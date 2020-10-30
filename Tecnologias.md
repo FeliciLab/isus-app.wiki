@@ -1,13 +1,13 @@
 ## Tecnologias
 
 - [Tech Stack](#tech-stack)
-  - [Start do Projeto.](#start-do-projeto)
-    - [Usando Android](#usando-android)
-    - [Usando o iOS](#usando-o-ios)
-  - [Erros comuns iOS](#erros-comuns-ios)
+- [Start do Projeto.](#start-do-projeto)
+  - [Usando Android](#usando-android)
+  - [Usando o iOS](#usando-o-ios)
+    - [Erros comuns iOS](#erros-comuns-ios)
       - [xcrun: error: SDK "iphoneos" cannot be located](#xcrun-error-sdk-iphoneos-cannot-be-located)
       - [Error: EMFILE: too many open files, watch at FSEvent.FSWatcher._handle.onchange (internal/fs/watchers.js:129:28)](#error-emfile-too-many-open-files-watch-at-fseventfswatcher_handleonchange-internalfswatchersjs12928)
-  - [Deploy da aplicação](#deploy-da-aplicação)
+- [Deploy da aplicação](#deploy-da-aplicação)
       - [Android](#android)
 ## Tech Stack
 
