@@ -1,1 +1,0 @@
-[Start do projeto](https://github.com/EscolaDeSaudePublica/isus-app/wiki/Tecnologias#start-do-projeto)
