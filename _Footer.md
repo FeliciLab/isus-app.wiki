@@ -1,0 +1,1 @@
+<img src='https://github.com/EscolaDeSaudePublica/isus-app/blob/efbda3e49e3aba90f2a17205be3aab3a11119f75/src/assets/images/isus.svg' width='160' />
