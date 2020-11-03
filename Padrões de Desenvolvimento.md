@@ -3,11 +3,8 @@
 - [Linguagem ubíqua](#linguagem-ubíqua)
 - [Feature toggles](#feature-toggles)
 - [Commits](#commits)
-  - [GitMoji :stuck_out_tongue_winking_eye:](#gitmoji-stuck_out_tongue_winking_eye)
-  - [O que esse commit faz?](#o-que-esse-commit-faz)
 - [Estilização dos componentes](#estilização-dos-componentes)
 - [Atualização de versão do Manejo Clínico](#atualização-de-versão-do-manejo-clínico)
-  - [Como atualizar](#como-atualizar)
 - [Banner do carrossel](#como-adicionar-banner-no-carrossel-da-home)
 
 ## Linguagem ubíqua
@@ -24,21 +21,22 @@ listadas no arquivo `src/utils/feature.js`. Elas seguem o padrão:
 As features ativas estão listadas em `src/featuresAtivas.js`. Para mais informações, acesse a [documentação](/Documentação#feature-toggle) sobre Feature Toggles do iSUS.
 
 ## Commits
-#### GitMoji :stuck_out_tongue_winking_eye:
+
 
 Usamos o GitMoji nos commits para categorizar mais intuitivamente em que tipo de atividade o commit atuou.
 
 ![gitmoji-cli](11eb9e40-ae47-11e6-90db-a1ad8a87b495.gif)
 > O cliente interativo do [gitmoji](https://github.com/carloscuesta/gitmoji) sendo usado para fazer a mensagem do commit.
 
-para instalar o gitmoji você só precisa ter o npm instalado e rodar o comando:
+Para instalar o gitmoji você só precisa ter o npm instalado e rodar o comando:
 
 ```bash
 npm i -g gitmoji-cli
 ```
 
-#### O que esse commit faz?
-É está pergunta que fazemos para escrever a mensagem do commit, assim conseguimos padronizar o commit, sempre começando com uma flexão verbal.
+Porém, caso não queira instalar, você pode apenas incluir o código do gitmoji desejado na mensagem do commit. Os códigos podem ser consultados [neste link](https://github.com/carloscuesta/gitmoji).
+
+Para escrever a mensagem do commit, nos perguntamos "o que esse commit faz?", assim conseguimos padronizar o commit, sempre começand com uma flexão verbal.
 
 Um exemplo desse exercício mental seria:
   ```
@@ -53,7 +51,7 @@ um exemplo desse nosso padrão de commit é:
     #42 :art: Agrupa os estilos do componente card-informativo.
 
 ## Estilização dos componentes
-Estamos trabalhando com stylesheet, agrupado por componentes, mas temos o plano de utilizar o [styled-components](https://styled-components.com/).
+Estamos trabalhando com stylesheet, agrupado por componentes, mas estamos gradualmente migrando para o uso de [styled-components](https://styled-components.com/). Os componentes mais novos já estão nesse novo formato, e é de boa prática que sempre quando mexermos no código antigo ou criarmos novas features, utlizarmos o ```styled components```.
 
 ## Atualização de versão do Manejo Clínico
 
@@ -76,8 +74,6 @@ Ele possui os seguintes atributos:
 - `lida`: informa se o conteúdo da versão já foi lido (esse valor muda de `true` para `false` ao clicar no banner de Manejo da Home)
 - `modificacoes`: informa em que estágios do Manejo houveram modificações nessa versão
 
-### Como atualizar
-
 Atualmente a atualização é feita de forma manual. No diretório `src/pages/ClinicalManagement/json` você terá acesso aos conteúdos de texto de todos os estágios.
 
 Antes de iniciar a atualização, procure pela propriedade `"iconeAtualizacao": " 🔴"` em todos os JSONs dos estágios e apague somente o ícone (`🔴`) pois ele é referente à atualização da versão passada.
@@ -92,7 +88,7 @@ Tendo tudo isso feito, basta somente atualizar o número da `versao` nesse JSON,
 
 Realize o commit com todas as alterações no código referentes a essa atualização.
 
-# Como adicionar banner no carrossel da Home
+## Como adicionar banner no carrossel da Home
 
 Para adicionar um banner no carrossel de banners da Home, basta acessar o arquivo `src/pages/Home/bannersDoCarrosel.js` e adicionar um objeto com uma chave `banner` com um componente de Banner com as seguintes propriedades: `titulo`, `imagem` e `enderecoUrl`.
 
