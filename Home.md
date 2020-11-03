@@ -13,3 +13,7 @@ O iSUS é uma iniciativa da [Escola de Saúde Pública](https://www.esp.ce.gov.b
 A criação do aplicativo compõe as ações da [Força Tarefa Digital de Combate ao Coronavírus](http://bit.ly/ForcaTarefaAntiCorona), que estão sendo realizadas de forma aberta para promover a inovação e viabilizar a colaboração em rede.
 
 O projeto conta ainda com o apoio da [ThoughtWorks](https://www.thoughtworks.com/pt), consultoria em tecnologia que está apoiando o projeto de forma voluntária, como parte de seu enfrentamento à pandemia.
+
+**Veja também:**
+- nosso [Kanban](https://github.com/orgs/EscolaDeSaudePublica/projects/20)
+- nosso [Grupo no Telegram](https://t.me/grupoanticorona)
