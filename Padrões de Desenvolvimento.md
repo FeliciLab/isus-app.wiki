@@ -1,0 +1,101 @@
+## Padrões de Desenvolvimento
+
+- [Linguagem ubíqua](#linguagem-ubíqua)
+- [Feature toggles](#feature-toggles)
+- [Commits](#commits)
+  - [GitMoji :stuck_out_tongue_winking_eye:](#gitmoji-stuck_out_tongue_winking_eye)
+  - [O que esse commit faz?](#o-que-esse-commit-faz)
+- [Estilização dos componentes](#estilização-dos-componentes)
+- [Atualização de versão do Manejo Clínico](#atualização-de-versão-do-manejo-clínico)
+  - [Como atualizar](#como-atualizar)
+- [Banner do carrossel](#como-adicionar-banner-no-carrossel-da-home)
+
+## Linguagem ubíqua
+Pela conveniência e constante proximidade com o negócio, decidimos utilizar a língua portuguesa em todo novo código do iSUS e em nossos commits. As features mais antigas ainda estão na língua inglesa. 
+
+## Feature toggles
+
+## Feature toggles
+Nós usamos feature toggles para o desenvolvimento de features. As festures toggles estão
+listadas no arquivo `src/utils/feature.js`. Elas seguem o padrão:
+
+    NOME_DA_FEATURE: 'numero_do_card'
+
+As features ativas estão listadas em `src/featuresAtivas.js`. Para mais informações, acesse a [documentação](/Documentação#feature-toggle) sobre Feature Toggles do iSUS.
+
+## Commits
+#### GitMoji :stuck_out_tongue_winking_eye:
+
+Usamos o GitMoji nos commits para categorizar mais intuitivamente em que tipo de atividade o commit atuou.
+
+![gitmoji-cli](11eb9e40-ae47-11e6-90db-a1ad8a87b495.gif)
+> O cliente interativo do [gitmoji](https://github.com/carloscuesta/gitmoji) sendo usado para fazer a mensagem do commit.
+
+para instalar o gitmoji você só precisa ter o npm instalado e rodar o comando:
+
+```bash
+npm i -g gitmoji-cli
+```
+
+#### O que esse commit faz?
+É está pergunta que fazemos para escrever a mensagem do commit, assim conseguimos padronizar o commit, sempre começando com uma flexão verbal.
+
+Um exemplo desse exercício mental seria:
+  ```
+  - o que esse commit faz?
+  - (esse commit) Altera o icone da Home no menu inferior.
+  ```
+
+Também colocamos o número da estória no ínicio do título do commit.
+
+um exemplo desse nosso padrão de commit é:
+
+    #42 :art: Agrupa os estilos do componente card-informativo.
+
+## Estilização dos componentes
+Estamos trabalhando com stylesheet, agrupado por componentes, mas temos o plano de utilizar o [styled-components](https://styled-components.com/).
+
+## Atualização de versão do Manejo Clínico
+
+Na pasta `src/pages/ClinicalManagement/json` existe um arquivo chamado `versao_manejo.json` que mantém as informações da versão atual:
+
+``` javascript
+  {
+    "versao": 2.4,
+    "lida": false,
+    "modificacoes": [
+      "estagio1",
+      "estagio4"
+    ]
+  }
+```
+
+Ele possui os seguintes atributos:
+
+- `versao`: número da versão atual do Manejo
+- `lida`: informa se o conteúdo da versão já foi lido (esse valor muda de `true` para `false` ao clicar no banner de Manejo da Home)
+- `modificacoes`: informa em que estágios do Manejo houveram modificações nessa versão
+
+### Como atualizar
+
+Atualmente a atualização é feita de forma manual. No diretório `src/pages/ClinicalManagement/json` você terá acesso aos conteúdos de texto de todos os estágios.
+
+Antes de iniciar a atualização, procure pela propriedade `"iconeAtualizacao": " 🔴"` em todos os JSONs dos estágios e apague somente o ícone (`🔴`) pois ele é referente à atualização da versão passada.
+
+Altere o conteúdo conforme a exigência seguindo, de preferência, a estrutura de JSON já estabelecida.
+
+Se for necessário, também pode mudar a estrutura do JSON para conseguir adicionar a alteração. Mas lembre-se de atualizar também o renderizador de conteúdo do estágio alterado (no diretório `src/pages/ClinicalManagement/estagios`) para que seja renderizado de acordo.
+
+Após ter feito as atualizações, adicione a propriedade `"iconeAtualizacao": " 🔴"` no JSON do estágio de forma que o ícone apareça ao final do parágrafo atualizado (você vai precisar fazer isso aparecer no renderizador também).
+
+Tendo tudo isso feito, basta somente atualizar o número da `versao` nesse JSON, colocar a propriedade `lida` como `false` (caso já não esteja) e inserir em `modificacoes` quais estágios tiveram mudanças seguindo o formato `"estagio<numero_do_estagio>"`.
+
+Realize o commit com todas as alterações no código referentes a essa atualização.
+
+# Como adicionar banner no carrossel da Home
+
+Para adicionar um banner no carrossel de banners da Home, basta acessar o arquivo `src/pages/Home/bannersDoCarrosel.js` e adicionar um objeto com uma chave `banner` com um componente de Banner com as seguintes propriedades: `titulo`, `imagem` e `enderecoUrl`.
+
+Para adicionar uma imagem no Banner, insira-a na pasta `src/assets/images`, importe-a no `src/pages/Home/bannersDoCarrosel.js` e adicione-a à propriedade `imagem` do componente Banner.
+
+Sugere-se um tamanho de imagem de 390px de largura e 130px de altura (fixa).
