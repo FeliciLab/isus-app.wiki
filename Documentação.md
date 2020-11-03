@@ -1,3 +1,7 @@
+- [Feature Toggles](#feature-toggles)
+- [Deploy da aplicação](#deploy-da-aplicação)
+  - [Android](#android)
+
 ## Feature Toggles
 
 O iSUS utiliza um modelo de desenvolvimento chamado **Trunk-based Development**. Uma das principais características desse modelo é que não criamos branches para o desenvolvimento de cada nova funcionalidade no nosso projeto. Isso nos facilita pois sempre temos o código pronto para ir para produção.
@@ -23,3 +27,9 @@ A feature geralmente recebe um número, esse número é correspondente a uma iss
 Enquanto essa feature ainda não está finalizada, ela deve permanecer desativada no repositório remoto, podendo ser ativada novamente quando estiver tudo funcionando corretamente, o que significa que a feature está pronta para o ambiente de teste.
 
 Removemos as feature toggles no final de cada sprint. Para isso, identificamos as features que não estão mais em homologação (já foram aprovadas e estão em produção), localizamos onde a feature está sendo implementada e a tiramos de dentro do `<Feature/>`, utilizando apenas o `activeComponent`. É importante também limpar o repositório de código que não está mais sendo usado ou não é adequado. É feito um commit para cada feature toggle removida, utilizando a mesma convenção do projeto que pode ser vista na página de Padrões de Desenvolvimento. Pode ser visto também um exemplo desse processo [nesse commit](https://github.com/EscolaDeSaudePublica/isus-app/commit/0181a247882557fc5706dcf937e143d0bf6cf3a6).
+
+## Deploy da Aplicação 
+O processo de deploy da aplicação está em construção. Temos o processo da plataforma Android, descrita abaixo.
+
+### Android
+  Para deploy da app para as lojas, solicitar acesso a keystore e as key-informations.
