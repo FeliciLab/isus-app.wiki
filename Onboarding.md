@@ -79,8 +79,9 @@ Dentro da pasta ```src```, o projeto está dividido nestas pastas:
 
 ## Bibliotecas utilizadas
 Utilizamos diversas bibliotecas específicas do React Native que nos permitem criar funcionalidades que utilizam os recursos dos sistemas operacionais (Android e iOS) sem ter que nos preocupar com os detalhes de baixo nível. Algumas das principais são:
-React Native Paper (biblioteca de componentes de UI)
-React Native Vector Icons (biblioteca de ícones)
+
+- React Native Paper (biblioteca de componentes de UI)
+- React Native Vector Icons (biblioteca de ícones)
 
 ## Padrões de desenvolvimento
 
