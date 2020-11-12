@@ -1,6 +1,11 @@
+- [Glossário](#glossario)
 - [Feature Toggles](#feature-toggles)
 - [Deploy da aplicação](#deploy-da-aplicação)
   - [Android](#android)
+
+## Glossário
+
+Como um time ágil, utilizamos vários termos que podem ser estranhos ou desconhecidos. Criamos então, um [glossário](https://docs.google.com/document/d/1QBQj0zqbMp7NyBN4XuVKLSzzJrslhWG_61XQ4dJwMgw/edit#heading=h.xq32rmpp7cp8) para ajudar na compreensão desses termos.
 
 ## Feature Toggles
 
