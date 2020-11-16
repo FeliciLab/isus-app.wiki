@@ -1,11 +1,29 @@
 ## Padrões de Desenvolvimento
 
+- [Board](#board)
 - [Linguagem ubíqua](#linguagem-ubíqua)
 - [Feature toggles](#feature-toggles)
 - [Commits](#commits)
 - [Estilização dos componentes](#estilização-dos-componentes)
 - [Atualização de versão do Manejo Clínico](#atualização-de-versão-do-manejo-clínico)
 - [Banner do carrossel](#como-adicionar-banner-no-carrossel-da-home)
+
+## Board
+Utilizamos o board do Github para controlar as nossas atividades. Você pode ver o baord [nesse link](https://github.com/orgs/EscolaDeSaudePublica/projects/20).
+
+**Legendas:**
+
+- To do: tarefas que ainda não foram começadas no desenvolvimento. Geralmente já estão priorizadas, sendo as mais de cima as mais prioritárias.
+- In progress: tarefas que estão em desenvolvimento.
+- Ready to test environment: é para onde a tarefa vai após ter passado no desk check. A tarefa fica lá até ser criada uma versão a ser liberada para teste.
+- Ready for QA: tarefas que já estão no ambiente de testes e podem ser testadas.
+- QA: tarefas que estão sendo testadas.
+- Ready for production: tarefas que estão prontas para irem para a produção.
+- Done (Production): tarefas que já estão em produção.
+
+**Observações:**
+- Quando uma tarefa não passa no QA, ela volta para To do com a descrição do bug achado.
+- Qualquer dúvida, entrar em contato com alguém do nosso time de desenvolvimento.
 
 ## Linguagem ubíqua
 Pela conveniência e constante proximidade com o negócio, decidimos utilizar a língua portuguesa em todo novo código do iSUS e em nossos commits. As features mais antigas ainda estão na língua inglesa. 
