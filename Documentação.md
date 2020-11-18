@@ -1,4 +1,5 @@
 - [Glossário](#glossario)
+- [Testes](#testes)
 - [Feature Toggles](#feature-toggles)
 - [Deploy da aplicação](#deploy-da-aplicação)
   - [Android](#android)
@@ -6,6 +7,34 @@
 ## Glossário
 
 Como um time ágil, utilizamos vários termos que podem ser estranhos ou desconhecidos. Criamos então, um [glossário](https://docs.google.com/document/d/1QBQj0zqbMp7NyBN4XuVKLSzzJrslhWG_61XQ4dJwMgw/edit#heading=h.xq32rmpp7cp8) para ajudar na compreensão desses termos.
+
+## Testes 
+
+Trabalhamos com a implementação de testes unitários no frontend e no backend. Isso nos ajuda a escrever código limpo e temos mais confiança de mandá-lo para produção. Para saber mais sobre os benefícios que testes automatizados podem trazer para o projeto, [clique aqui](https://auditeste.com.br/beneficios-testes-automatizados/).
+
+### Frontend
+
+Utilizamos a [Testing Library](https://testing-library.com/docs/react-native-testing-library/intro/) para os testes no frontend. 
+
+Toda tarefa que fazemos deve ser entregue com testes unitários que cubram pelo menos os critérios de aceitação descritos na história.
+
+Você pode ver um exemplo dos testes unitários que implementamos [clicando aqui](https://github.com/EscolaDeSaudePublica/isus-app/blob/develop/__tests__/components/ComponenteExemplo.test.js). Esse teste foi realizado em uma das nossas mob sessions, onde o time de desenvolvimento se junta para aprender e fazer live codes de testes unitários.
+
+**Nomenclaturas**
+
+O nome do teste deve descrever o que o teste deve fazer, por exemplo, ```deve ir para tela de cadastro ao apertar botão``` ou ```botão de editar deve estar na tela```. Desse modo, fica mais fácil de identificar o erro caso algum teste esteja falhando.
+
+Utilizamos um padrão para o ```testeID``` também. Ele deve ser:
+
+```React
+testID: 'componente-pagina_em_que_esta-funcao'
+```
+
+Como por exemplo:
+
+```React
+testID: 'botao-perfil-excluir'
+```
 
 ## Feature Toggles
 
