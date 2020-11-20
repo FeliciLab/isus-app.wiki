@@ -54,7 +54,7 @@ Para gerenciar nossas Feature Toggles, usamos a biblioteca [react-feature-togles
   />
 ```
 
-A feature geralmente recebe um número, esse número é correspondente a uma issue do projeto. As Feature pode ser gerenciada através do arquivo `src/featureAtivas.js`. Essse arquivo contém uma lista com todas as features que estão ativas no momento. Para adicionar uma nova feature, basta adicionar uma nova Feature em `src/utils/features.js`.
+A feature geralmente recebe um número, esse número é correspondente a uma issue do projeto. As Feature pode ser gerenciada através do arquivo `src/featureAtivas.js`. Essse arquivo contém uma lista com todas as features que estão ativas no momento. Para adicionar uma nova feature, basta adicionar uma nova Feature em `src/constantes/features.js`.
 
 `activeComponent` é a chamada do componente quando a feature estiver ativada. Ao ser removida a Feature em `src/featureAtivas.js`, ele deixará de aparecer e irá exibir o componente passado para`inactiveComponent`, caso essa propriedade esteja sendo declarada com algum componente. Caso contrário, não aparecerá nada naquele espaço 
 
