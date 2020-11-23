@@ -1,6 +1,8 @@
 ## Padrões de Desenvolvimento
 
 - [Board](#board)
+  - [Board de desenvolvimento](#board-de-desenvolvimento)
+  - [Board de gestão](#board-de-gestão)
 - [Linguagem ubíqua](#linguagem-ubíqua)
 - [Feature toggles](#feature-toggles)
 - [Commits](#commits)
