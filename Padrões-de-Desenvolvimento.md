@@ -9,6 +9,9 @@
 - [Banner do carrossel](#como-adicionar-banner-no-carrossel-da-home)
 
 ## Board
+
+### Board de Desenvolvimento
+
 Utilizamos o board do Github para controlar as nossas atividades. Você pode ver o baord [nesse link](https://github.com/orgs/EscolaDeSaudePublica/projects/20).
 
 **Legendas:**
@@ -28,6 +31,8 @@ Utilizamos o board do Github para controlar as nossas atividades. Você pode ver
 ## Linguagem ubíqua
 Pela conveniência e constante proximidade com o negócio, decidimos utilizar a língua portuguesa em todo novo código do iSUS e em nossos commits. As features mais antigas ainda estão na língua inglesa. 
 
+### Board de Gestão
+[WIP]
 ## Feature toggles
 
 ## Feature toggles
