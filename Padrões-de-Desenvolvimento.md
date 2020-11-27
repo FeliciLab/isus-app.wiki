@@ -6,6 +6,7 @@
 - [Linguagem ubíqua](#linguagem-ubíqua)
 - [Feature toggles](#feature-toggles)
 - [Commits](#commits)
+- [Dívidas técnicas](#dívidas-técnicas)
 - [Estilização dos componentes](#estilização-dos-componentes)
 - [Atualização de versão do Manejo Clínico](#atualização-de-versão-do-manejo-clínico)
 - [Banner do carrossel](#como-adicionar-banner-no-carrossel-da-home)
@@ -47,11 +48,7 @@ As features ativas estão listadas em `src/featuresAtivas.js`. Para mais informa
 
 ## Commits
 
-
 Usamos o GitMoji nos commits para categorizar mais intuitivamente em que tipo de atividade o commit atuou.
-
-![gitmoji-cli](11eb9e40-ae47-11e6-90db-a1ad8a87b495.gif)
-> O cliente interativo do [gitmoji](https://github.com/carloscuesta/gitmoji) sendo usado para fazer a mensagem do commit.
 
 Para instalar o gitmoji você só precisa ter o npm instalado e rodar o comando:
 
@@ -75,7 +72,14 @@ um exemplo desse nosso padrão de commit é:
 
     #42 :art: Agrupa os estilos do componente card-informativo.
 
+## Dívidas Técnicas
+
+Uma dívida técnica ou um débito técnico é algo do código que pode trazer mais valor para a usuária final ou para as pessoas desenvolvedoras, mas que custaria (tempo ou esforço) para a implementação. Você pode saber mais sobre débito técnico [aqui](https://ezdevs.com.br/o-que-e-debito-tecnico-saiba-como-tratar/).
+
+Para lidar com as dívidas, utilizamos esse [board](https://jamboard.google.com/d/1Z1zn7muTPw50XTmaAVN48yIKvrlsuY5Q70QJlGOZ9JI/viewer?f=0), onde mapeamos todos os débitos e solucionamos eles de acordo com o tempo e a disponibilidade do time.
+
 ## Estilização dos componentes
+
 Estamos trabalhando com stylesheet, agrupado por componentes, mas estamos gradualmente migrando para o uso de [styled-components](https://styled-components.com/). Os componentes mais novos já estão nesse novo formato, e é de boa prática que sempre quando mexermos no código antigo ou criarmos novas features, utlizarmos o ```styled components```.
 
 ## Atualização de versão do Manejo Clínico
