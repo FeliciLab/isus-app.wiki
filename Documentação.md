@@ -1,8 +1,12 @@
 - [Glossário](#glossario)
 - [Testes](#testes)
 - [Feature Toggles](#feature-toggles)
-- [Deploy da aplicação](#deploy-da-aplicação)
-  - [Android](#android)
+- [Deploy da Aplicação](#deploy-da-aplicação)
+  - [Sobre o Bitrise](#sobre-o-bitrise)
+  - [Processo de Deploy](#processo-de-deploy)
+  - [Workflows](#workflows)
+  - [Configurações importantes do Bitrise](#configurações-importantes-do-bitrise)
+  - [Links úteis](#links-úteis)
 
 ## Glossário
 
@@ -63,7 +67,75 @@ Enquanto essa feature ainda não está finalizada, ela deve permanecer desativad
 Removemos as feature toggles no final de cada sprint. Para isso, identificamos as features que não estão mais em homologação (já foram aprovadas e estão em produção), localizamos onde a feature está sendo implementada e a tiramos de dentro do `<Feature/>`, utilizando apenas o `activeComponent`. É importante também limpar o repositório de código que não está mais sendo usado ou não é adequado. É feito um commit para cada feature toggle removida, utilizando a mesma convenção do projeto que pode ser vista na página de Padrões de Desenvolvimento. Pode ser visto também um exemplo desse processo [nesse commit](https://github.com/EscolaDeSaudePublica/isus-app/commit/0181a247882557fc5706dcf937e143d0bf6cf3a6).
 
 ## Deploy da Aplicação 
-O processo de deploy da aplicação está em construção. Temos o processo da plataforma Android, descrita abaixo.
+Desde a versão 3.11.5 o processo de deploy ocorre de forma automatizada utilizando a ferramenta Bitrise. As principais vantagens do deploy automatizado são:
 
-### Android
-  Para deploy da app para as lojas, solicitar acesso a keystore e as key-informations.
+- Ajuda a evitar erros humanos durante o processo.
+- Não ocupa grande parte do tempo de uma pessoa desenvolvedora.
+- O conhecimento do processo de deploy não fica centralizado em apenas uma pessoa.
+
+### Sobre o Bitrise
+
+O Bitrise é uma ferramenta de CI/CD focada no universo mobile. Ela permite construir, testar e implantar apps construídos de forma nativa ou híbrida. Além disso, tem fácil integração com diversos serviços como GitHub, Slack, Google Play e App Store. 
+
+Na edição 23 do Technology Radar da Thoughtworks o Bitrise é indicado como uma ferramenta que a indústria deve adotar. A publicação menciona que ele é fácil de configurar e fornece um conjunto abrangente de etapas predefinidas para a maioria das necessidades de desenvolvimento.
+
+Em nossos testes, percebemos que o Bitrise  possui uma interface intuitiva e um suporte rápido. Além disso, percebemos outras vantagens como o fato de não necessitar de uma máquina MAC e não exige os recursos computacionais da máquina do desenvolvedor já que todo o processo  ocorre remotamente.
+
+O Bitrise oferece planos pagos e gratuitos. A relação dos planos disponíveis pode ser consultada [aqui](https://www.bitrise.io/pricing). Em nossa aplicação estamos utilizando o plano gratuito. Ele permite até 200 builds por mês com duração de até 50 minutos cada. Atualmente acreditamos que o ponto em que se encontra a aplicação, esses números é o suficiente considerando a quantidade de deploys previstos por mês e a duração de cada Deploy.
+
+No futuro, com o crescimento do app, esses números poderão não ser o suficientes. Portanto, nesse caso, será necessário adquirir um plano pago para poder realizar os deploys com sucesso.
+
+### Processo de Deploy
+
+De forma resumida para gerar uma nova versão do iSUS é necessário:
+
+1. No arquivo `package.json`,  altere a tag `version` para a versão desejada (Ex: 3.11.70 → 3.11.71)
+2. Execute comando `yarn post-version` para atualizar as versões do Android e iOS com a versão especificada.
+3. Fazer o commit das alterações e subir para o repositório.
+4. Por fim, ir no bitrise rodar os workflows `deploy_android` e `deploy_iOS`
+5. Ao finalizar o `deploy_iOS`, acesse o site da [Apple store connect](https://appstoreconnect.apple.com/) com uma conta de Gerenciador de Apps e Forneça as informações de conformidade de exportação. As leis de exportação exigem que os produtos que contenham criptografia estejam devidamente autorizados para exportação. Atualmente o App do iSUS **não utiliza criptografia**. Por isso, marque a opção **Não** e inicie o teste interno.
+
+### Workflows
+
+Workflow consiste em uma série de etapas a serem realizadas para disponibilizar o app nas lojas de aplicativos. Criamos alguns workflows no Bitrise baseados nas necessidades do nosso projeto. Segue a descrição desses workflows.
+
+- **deploy_android**
+
+    Responsável por fazer o processo de entrega do build Android em um AppBundle (.aab) e a subida para a faixa de teste interno da Google Play. 
+
+- **deploy_android_sem_loja**
+
+    Realiza as mesmas etapas do workflow deploy_android, porém apenas gera um arquivo instalável no celular (.apk) e não manda o mesmo para a Google Play.
+
+- **deploy_iOS**
+
+    Responsável por fazer o processo de entrega do app iOS do archive até o TestFlight.
+
+### Configurações importantes do Bitrise
+
+É importante estar atento as seguintes configurações do Bitrise para garantir o pleno funcionamento dos deploys.
+
+- **Secrets**
+
+    Todos os segredos da aplicação, estão armazenados de forma criptografada nessa aba do Bitrise. Sempre que houver necessidade de criar uma variável que não deve ser exposta devemos utilizar os secrets.
+
+- **Variáveis de ambiente (Env Vars)**
+
+    Todos os workflows utilizando uma etapa de criação do arquivo .env. Essa etapa utiliza várias variáveis criadas no secrets.
+
+- **Code Sign (Certificados e perfis)**
+
+    Nessa aba do bitrise estão armazenados todos os certificados e perfis necessários para fazer o deploy do aplicativo nas lojas da Google e da Apple.
+
+    Os provisionning profiles foram definidos de maneira estática e têm validade de 1 ano. Caso seja necessário criar um novo provisioning profile ele deve ter o mesmo nome dos atuais.
+
+### Links úteis
+
+- [Apresentação sobre o bitrise](https://thoughtworks.zoom.us/rec/share/AuEXgh7VxP02jhxv25Etz65f6FfWwV0vSBQ-IGGbPbOjvEC8sMzZrFv-FE_dW5pU.Xon-kYTnCDtpkWHX)
+
+    Senha de acesso: gzv2a%.1
+
+- [Documentação oficial](https://devcenter.bitrise.io/)
+
+- [TechRadar](https://www.thoughtworks.com/pt/radar/tools/bitrise)
+
