@@ -7,6 +7,10 @@
   - [Workflows](#workflows)
   - [Configurações importantes do Bitrise](#configurações-importantes-do-bitrise)
   - [Links úteis](#links-úteis)
+- [Firebase Analytics](#firebase-analytics)
+  - [Como adicionar um novo tagueamento](#como-adicionar-um-novo-tagueamento)
+- [Firebase Crashlytics](#firebase-crashlytics)
+  - [Como adicionar um novo log no Crashlytics](#como-adicionar-um-novo-log-no-crashlytics)
 
 ## Glossário
 
@@ -138,4 +142,26 @@ Workflow consiste em uma série de etapas a serem realizadas para disponibilizar
 - [Documentação oficial](https://devcenter.bitrise.io/)
 
 - [TechRadar](https://www.thoughtworks.com/pt/radar/tools/bitrise)
+
+## Firebase Analytics
+
+O Firebase Analytics gera relatórios para diversos eventos diferentes no Android e iOS. Além disso é possível definir eventos personalizados para a apalicação. Com ele conseguimos vários insights do comportamento do usário no App, como onde o usuário clicou e por quanto tempo pernaneceu em uma determinada página. Também é possível obter dados de origem e quais são os modelos de dispositivos utilizados.
+
+
+### Como adicionar um novo tagueamento
+
+Em nossa aplicação capturamos os eventos padrões e o eventos personalizados.
+
+Para adicionar um novo tagueamento utilize a função analyticsData conforme exemplo abaixo.
+O primeiro parâmetro é o nome do evento, o segundo é o tipo e o terceiro é a categoria.
+
+```
+import { analyticsData } from '../utils/analytics';
+
+analyticsData('Home', 'Click', 'Home');
+```
+
+## Firebase Crashlytics
+
+### Como adicionar um novo log no Crashlytics
 
