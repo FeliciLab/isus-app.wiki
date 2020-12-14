@@ -15,7 +15,7 @@
 
 ### Board de Desenvolvimento
 
-Utilizamos o board do Github para controlar as nossas atividades. Você pode ver o baord [nesse link](https://github.com/orgs/EscolaDeSaudePublica/projects/20).
+Utilizamos o board do Github para controlar as nossas atividades. Você pode ver o board [nesse link](https://github.com/orgs/EscolaDeSaudePublica/projects/20).
 
 **Legendas:**
 
@@ -35,7 +35,27 @@ Utilizamos o board do Github para controlar as nossas atividades. Você pode ver
 Pela conveniência e constante proximidade com o negócio, decidimos utilizar a língua portuguesa em todo novo código do iSUS e em nossos commits. As features mais antigas ainda estão na língua inglesa. 
 
 ### Board de Gestão
-[WIP]
+
+Utilizamos o board do Github para controlar as nossas atividades. Você pode ver o board nesse link [nesse link](https://github.com/orgs/EscolaDeSaudePublica/projects/31).
+
+**Legendas:**
+
+- Épicos: Cards que representam os épicos do nosso produto, ou seja, grandes marcos que estão planejados para implementarmos no iSUS. Importante lembrar que épicos não são eternos, e que devem ser desdobrados em tarefas de modo a um dia tornarem-se tópicos concluídos.
+
+- Backlog: Atividades ou ideias que devem ser quebradas e refinadas para conseguirmos implementar no projeto. Caso deixem de ser ideias factíveis ou relevantes na dinâmica dos processos de trabalho e contextos de negócios, poderão ser arquivadas ou descartadas.
+
+- Priorizadas: Estórias que foram priorizadas devido sua importância, urgência, esforço e valor gerado para ser iniciado o refinamento.
+
+- Entendimento: Estórias que estão tendo seu contexto entendido; aqui acontece a busca de informações, alinhamento de expectativa da entrega da estória e escopo que será atacado na atividade.
+
+- UX: Etapa dedicada a criação de experiência de usuário, criação de interfaces, protótipos, definição de mensagens, entre outros artefatos que influenciam a jornada da pessoa usuária em nosso app.
+
+- Detalhamento de Negócio: Etapa dedicada para realização de ajustes necessários em relação a regras de negócio da atividade; finalização de atualizações e ajustes na estória para deixa-la pronta para implementação.
+
+- Detalhamento Técnico: Etapa específica para detalhamento técnico que possa auxiliar o time na contextualização e implementação da estória em nível técnico.
+
+- Próxima Sprint: Estórias com o detalhamento de negócio, técnico e experiência de usuário criada; nesse momento, a estória está pronta para ser desenvolvida. Aqui, a estória deve ter passado pelo detalhamento de negócio, técnico, UX e cerimônia de refinamento a fim de estar o mais clara possível para ser desenvolvida pelo time. Este é o ponto final do board, de onde as tarefas seguem para To Do no board de desenvolvimento.
+
 ## Feature toggles
 
 ## Feature toggles
