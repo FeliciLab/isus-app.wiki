@@ -145,15 +145,16 @@ Workflow consiste em uma série de etapas a serem realizadas para disponibilizar
 
 ## Firebase Analytics
 
-O Firebase Analytics gera relatórios para diversos eventos diferentes no Android e iOS. Além disso é possível definir eventos personalizados para a apalicação. Com ele conseguimos vários insights do comportamento do usário no App, como onde o usuário clicou e por quanto tempo pernaneceu em uma determinada página. Também é possível obter dados de origem e quais são os modelos de dispositivos utilizados.
-
+O Firebase Analytics gera relatórios para diversos eventos no Android e iOS. Além disso, é possível definir eventos personalizados para a aplicação. Com ele conseguimos vários insights do comportamento do usuário no App, como onde o usuário clicou e por quanto tempo permaneceu em uma determinada página. Também é possível obter dados de origem e quais são os modelos de dispositivos utilizados. Ele será fundamental para que possamos tomar decisões mais fundamentadas no comportamento do nosso usuário. 
 
 ### Como adicionar um novo tagueamento
 
 Em nossa aplicação capturamos os eventos padrões e o eventos personalizados.
 
-Para adicionar um novo tagueamento utilize a função analyticsData conforme exemplo abaixo.
-O primeiro parâmetro é o nome do evento, o segundo é o tipo e o terceiro é a categoria.
+Para adicionar um novo tagueamento utilize a função analyticsData conforme exemplo abaixo.O primeiro parâmetro é o nome do evento, o segundo é o tipo e o terceiro é a categoria.
+
+Para mais exemplos, favor consultar a [documentação oficial](https://rnfirebase.io/analytics/usage)
+
 
 ```
 import { analyticsData } from '../utils/analytics';
@@ -163,5 +164,19 @@ analyticsData('Home', 'Click', 'Home');
 
 ## Firebase Crashlytics
 
+O Firebase Crashlytics fornece relatórios de falhas em tempo real da aplicação. Como ele conseguimos ter acesso a dados importantes para a resolução de problemas, travamentos e crashs no aplicativo.
+O relatórios podem ser visualizados no [console do Firebase](https://console.firebase.google.com/).
+
 ### Como adicionar um novo log no Crashlytics
+
+Podemos enviar logs de erros personalizados conforme o exemplo abaixo. O ideal é que todo _try catch_ construído na aplicação envie dados em caso de erro.
+Para mais exemplos, favor consultar a [documentação oficial](https://rnfirebase.io/crashlytics/usage).
+
+```
+import crashlytics from '@react-native-firebase/crashlytics';
+
+crashlytics().log('Updating user count.');
+crashlytics().recordError(error);
+```
+
 
