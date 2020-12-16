@@ -1,6 +1,7 @@
 - [Glossário](#glossario)
 - [Testes](#testes)
 - [Feature Toggles](#feature-toggles)
+- [Rotas](#Rotas)
 - [Deploy da Aplicação](#deploy-da-aplicação)
   - [Sobre o Bitrise](#sobre-o-bitrise)
   - [Processo de Deploy](#processo-de-deploy)
