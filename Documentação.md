@@ -70,6 +70,14 @@ Enquanto essa feature ainda não está finalizada, ela deve permanecer desativad
 
 Removemos as feature toggles no final de cada sprint. Para isso, identificamos as features que não estão mais em homologação (já foram aprovadas e estão em produção), localizamos onde a feature está sendo implementada e a tiramos de dentro do `<Feature/>`, utilizando apenas o `activeComponent`. É importante também limpar o repositório de código que não está mais sendo usado ou não é adequado. É feito um commit para cada feature toggle removida, utilizando a mesma convenção do projeto que pode ser vista na página de Padrões de Desenvolvimento. Pode ser visto também um exemplo desse processo [nesse commit](https://github.com/EscolaDeSaudePublica/isus-app/commit/0181a247882557fc5706dcf937e143d0bf6cf3a6).
 
+## Rotas
+
+As rotas estão declaradas dentro da pasta `routes`. Os nomes rotas são declaradas dentro do arquivo de `rotas.js` na pasta `constantes`. Elas dever ser inseridas em Snake Case e em Caixa alta conforme o exemplo a seguir:
+````
+
+"CONTEUDO_PERSONALIZADO"
+
+````
 ## Deploy da Aplicação 
 Desde a versão 3.11.5 o processo de deploy ocorre de forma automatizada utilizando a ferramenta Bitrise. As principais vantagens do deploy automatizado são:
 
