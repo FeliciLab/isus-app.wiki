@@ -154,9 +154,9 @@ Workflow consiste em uma série de etapas a serem realizadas para disponibilizar
 
 ## Firebase Analytics
 
-O Firebase Analytics gera relatórios para diversos eventos no Android e iOS. Além disso, é possível definir eventos personalizados para a aplicação. Com ele conseguimos vários insights do comportamento do usuário no App, como onde o usuário clicou e por quanto tempo permaneceu em uma determinada página. Também é possível obter dados de origem e quais são os modelos de dispositivos utilizados. Ele será fundamental para que possamos tomar decisões mais fundamentadas no comportamento do nosso usuário. 
+O Firebase Analytics gera relatórios para diversos eventos no Android e iOS. Além disso, é possível definir eventos personalizados para a aplicação. Com ele conseguimos vários insights do comportamento do usuário no App. Como por exemplo, onde o usuário clicou e por quanto tempo permaneceu em uma determinada página. Também, é possível obter dados de origem e quais são os modelos de dispositivos utilizados. Ele será fundamental para que possamos tomar decisões mais fundamentadas no comportamento do nosso usuário. 
 
-Toda vez que um usúario entra em uma rota específica o trecho de código abaixo fica responsável por rastrear a rota atual em que ele se encontra. 
+Toda vez que um usúario entra em uma rota específica, o trecho de código abaixo fica responsável por rastrear a rota atual em que ele se encontra. Esse trecho de código foi retirado do arquivo index.js da pasta routes do projeto.
 
 ```
 <NavigationContainer
@@ -179,9 +179,9 @@ Toda vez que um usúario entra em uma rota específica o trecho de código abaix
 
 ### Como adicionar um novo tagueamento
 
-Em nossa aplicação capturamos os eventos padrões e o eventos personalizados. Os eventos padrões são capturados automaticamente pelo Firebase Analytics (Ex: mudança de rotas). Para taguear as ações específicas dos usuários, precisamos criar eventos personalizados.
+Em nossa aplicação capturamos os eventos padrões e eventos personalizados. Os eventos padrões são capturados automaticamente pelo Firebase Analytics (Ex: mudança de rotas). Para taguear as ações específicas dos usuários, precisamos criar eventos personalizados.
 
-Para adicionar um novo evento personalizado utilize a função analyticsData conforme exemplo abaixo. 
+Para adicionar um novo evento personalizado utilize a função `analyticsData` conforme exemplo abaixo. 
 
 ```
 import { analyticsData } from '../utils/analytics';
@@ -194,7 +194,7 @@ Para mais exemplos, favor consultar a [documentação oficial](https://rnfirebas
 
 ## Firebase Crashlytics
 
-O Firebase Crashlytics fornece relatórios de falhas em tempo real da aplicação. Como ele conseguimos ter acesso a dados importantes para a resolução de problemas, travamentos e crashs no aplicativo.
+O Firebase Crashlytics fornece relatórios de falhas em tempo real da aplicação. Com ele conseguimos ter acesso a dados importantes para a resolução de problemas, travamentos e crashs no aplicativo.
 O relatórios podem ser visualizados no [console do Firebase](https://console.firebase.google.com/).
 
 ### Como adicionar um novo log no Crashlytics
