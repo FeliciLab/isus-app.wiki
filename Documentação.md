@@ -156,20 +156,41 @@ Workflow consiste em uma série de etapas a serem realizadas para disponibilizar
 
 O Firebase Analytics gera relatórios para diversos eventos no Android e iOS. Além disso, é possível definir eventos personalizados para a aplicação. Com ele conseguimos vários insights do comportamento do usuário no App, como onde o usuário clicou e por quanto tempo permaneceu em uma determinada página. Também é possível obter dados de origem e quais são os modelos de dispositivos utilizados. Ele será fundamental para que possamos tomar decisões mais fundamentadas no comportamento do nosso usuário. 
 
+Toda vez que um usúario entra em uma rota específica o trecho de código abaixo fica responsável por rastrear a rota atual em que ele se encontra. 
+
+```
+<NavigationContainer
+      ref={navigationRef}
+      onReady={() => { routeNameRef.current = navigationRef.current.getCurrentRoute().name; }}
+      onStateChange={() => {
+        const previousRouteName = routeNameRef.current;
+        const currentRouteName = navigationRef.current.getCurrentRoute().name;
+
+        if (previousRouteName !== currentRouteName) {
+          analytics().logScreenView({
+            screen_name: currentRouteName,
+            screen_class: currentRouteName,
+          });
+        }
+        routeNameRef.current = currentRouteName;
+      }}
+    >
+```
+
 ### Como adicionar um novo tagueamento
 
-Em nossa aplicação capturamos os eventos padrões e o eventos personalizados.
+Em nossa aplicação capturamos os eventos padrões e o eventos personalizados. Os eventos padrões são capturados automaticamente pelo Firebase Analytics (Ex: mudança de rotas). Para taguear as ações específicas dos usuários, precisamos criar eventos personalizados.
 
-Para adicionar um novo tagueamento utilize a função analyticsData conforme exemplo abaixo.O primeiro parâmetro é o nome do evento, o segundo é o tipo e o terceiro é a categoria.
-
-Para mais exemplos, favor consultar a [documentação oficial](https://rnfirebase.io/analytics/usage)
-
+Para adicionar um novo evento personalizado utilize a função analyticsData conforme exemplo abaixo. 
 
 ```
 import { analyticsData } from '../utils/analytics';
 
 analyticsData('Home', 'Click', 'Home');
 ```
+
+O primeiro parâmetro é o nome do evento, o segundo é o tipo e o terceiro é a categoria. Usualmente esses parâmetros são definidos durante a criação do card da atividade.
+Para mais exemplos, favor consultar a [documentação oficial](https://rnfirebase.io/analytics/usage)
 
 ## Firebase Crashlytics
 
@@ -182,10 +203,17 @@ Podemos enviar logs de erros personalizados conforme o exemplo abaixo. O ideal �
 Para mais exemplos, favor consultar a [documentação oficial](https://rnfirebase.io/crashlytics/usage).
 
 ```
-import crashlytics from '@react-native-firebase/crashlytics';
-
-crashlytics().log('Updating user count.');
-crashlytics().recordError(error);
+function atualizaContagemUsuarios() {
+    crashlytics().log('Atualiza contagem de usuários.');
+    try {
+      if (usuarios) {
+        // Atualiza contagem de usuários
+      }
+    } catch (e) {
+      crashlytics().recordError(error);
+      console.log(e);
+    }
+  }
 ```
 
 
