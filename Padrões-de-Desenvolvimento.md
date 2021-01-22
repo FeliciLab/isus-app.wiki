@@ -139,8 +139,8 @@ Realize o commit com todas as alterações no código referentes a essa atualiza
 
 ## Como adicionar banner no carrossel da Home
 
-Para adicionar um banner no carrossel de banners da Home, basta acessar o arquivo `src/pages/Home/bannersDoCarrosel.js` e adicionar um objeto com uma chave `banner` com um componente de Banner com as seguintes propriedades: `titulo`, `imagem` e `enderecoUrl`.
+Para adicionar um banner no carrossel de banners da Home, basta acessar o arquivo `src/pages/Home/Banners/listaDeBanners.js` e adicionar um objeto com uma chave `banner` com um componente de Banner com as seguintes propriedades: `titulo`, `imagem` e `enderecoUrl`.
 
-Para adicionar uma imagem no Banner, insira-a na pasta `src/assets/images`, importe-a no `src/pages/Home/bannersDoCarrosel.js` e adicione-a à propriedade `imagem` do componente Banner.
+Para adicionar uma imagem no Banner, insira-a na pasta `src/assets/images`, importe-a no `src/pages/Home/Banners/listaDeBanners.js` e adicione-a à propriedade `imagem` do componente Banner.
 
 Sugere-se um tamanho de imagem de 390px de largura e 130px de altura (fixa).
