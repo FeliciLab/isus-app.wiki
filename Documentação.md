@@ -23,11 +23,13 @@ Trabalhamos com a implementação de testes unitários no frontend e no backend.
 
 ### Frontend
 
-Utilizamos a [Testing Library](https://testing-library.com/docs/react-native-testing-library/intro/) para os testes no frontend. 
+Utilizamos a [React native Testing Library](https://callstack.github.io/react-native-testing-library/docs/getting-started/) para os testes no frontend. 
 
 Toda tarefa que fazemos deve ser entregue com testes unitários que cubram pelo menos os critérios de aceitação descritos na história.
 
 Você pode ver um exemplo dos testes unitários que implementamos [clicando aqui](https://github.com/EscolaDeSaudePublica/isus-app/blob/develop/__tests__/components/ComponenteExemplo.test.js). Esse teste foi realizado em uma das nossas mob sessions, onde o time de desenvolvimento se junta para aprender e fazer live codes de testes unitários.
+
+Uma boa prática que nós gostamos de fazer é sempre rodar os testes do projeto usando o `yarn test` antes de cada push. Isso auxilia a não levar algum caso de teste com erros para outra pessoa desenvolvedora e ajuda a entregar um código funcionando.
 
 **Nomenclaturas**
 
