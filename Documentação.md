@@ -25,7 +25,7 @@ Trabalhamos com a implementação de testes unitários no frontend e no backend.
 
 Utilizamos a [React native Testing Library](https://callstack.github.io/react-native-testing-library/docs/getting-started/) para os testes no frontend. 
 
-Toda tarefa que fazemos deve ser entregue com testes unitários que cubram pelo menos os critérios de aceitação descritos na história.
+Toda tarefa que fazemos deve ser entregue com testes unitários que cubram pelo menos os critérios de aceitação descritos na história. Todos o desenvolvimento das aplicações são realizadas utilizando TDD(_Test Driven Development_).
 
 Você pode ver um exemplo dos testes unitários que implementamos [clicando aqui](https://github.com/EscolaDeSaudePublica/isus-app/blob/develop/__tests__/components/ComponenteExemplo.test.js). Esse teste foi realizado em uma das nossas mob sessions, onde o time de desenvolvimento se junta para aprender e fazer live codes de testes unitários.
 
