@@ -188,10 +188,10 @@ Para adicionar um novo evento personalizado utilize a função `analyticsData` c
 ```
 import { analyticsData } from '../utils/analytics';
 
-analyticsData('Home', 'Click', 'Home');
+analyticsData('Home', 'Click', 'home');
 ```
 
-O primeiro parâmetro é o nome do evento, o segundo é o tipo e o terceiro é a categoria. Usualmente esses parâmetros são definidos durante a criação do card da atividade.
+O primeiro parâmetro é o rótulo (_label_) do evento, o segundo é a ação (_actions_) do evento e o terceiro é a categoria (_category_). Usualmente esses parâmetros são definidos durante a criação do card da atividade.
 Para mais exemplos, favor consultar a [documentação oficial](https://rnfirebase.io/analytics/usage)
 
 ## Firebase Crashlytics
