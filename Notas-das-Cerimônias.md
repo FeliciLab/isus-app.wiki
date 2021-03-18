@@ -31,3 +31,14 @@ Problema: De que governo? Não está claro que é Ceará, pois nem todos conhece
 - Refinamento do Ticket 261 do freshdesk. Nova issue #463 adicionada como bug (prioridade) no board de gestão em UX. Mayara ver e direcionar o próximo passo.
 
 - Adicionadas as issues (bug) #465 e #466 para próxima sprint. Elas tem relação com problemas na edição de perfil integrado com ID_SAUDE e em edição de perfil do próprio iSUS. É possível que a finalização da issue #453 (integrar exp do idsaude) resolva ou encaminhe o problema de edição com idsaude (#465), por isso foi decidido que #465 e #466 não seriam começadas imediatamente.
+
+---
+
+# Daily 17.03.2021
+
+> Atividades
+
+#460 subiu pra produção
+#346 ->QA. Analitycs. Vai ser feito QA em checkDesk com Wanderley e Rui. Um card vai ser aberto e refinado hoje no refinaDEV.
+#453 - Chicão e Laysa. Em andamento. Novo componente de dropdown está sendo inserido para tentar deixar o design mais próximo do figma.
+#384 - Jeferson e Rui. Em andamento. Estão fazendo a lógica de tentar 3x a conexão e mudar de tela para tentar mais tarde.
