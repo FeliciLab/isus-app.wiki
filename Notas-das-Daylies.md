@@ -1,5 +1,4 @@
-# 18/03/2021 [@laysa
-
+# 18/03/2021
 
 #346 Teste de QA - Wanderley e Rui vão fazer depois da daily.
 
