@@ -1,3 +1,71 @@
+# Reunião de QA
+
+> 1. Onde salvar as "atas" das dailies
+
+- Criada na wiki uma página chamada Notas das Cerimônias para registrar todas as resoluções [link](https://github.com/EscolaDeSaudePublica/isus-app/wiki/Notas-das-Cerim%C3%B4nias)
+- Será revezado quem escreverá as atas/notas
+- Formatação do documento:
+  - Escrever em ordem decrescente de eventos.
+  - Utilizar `Horizontal Rule` para separar as notas
+  - Utilizar `H1` para o titulo da nota
+  - Utilizar `Blockquote` para os tópicos das notas
+
+> 2. Cerimônias e tempo do time
+
+Ficou decidido ser avaliado para se por em prática.
+
+`Problemas:`
+
+1. Devido ao fato de termos muitas cerimônias semanais, hoje, o time quebra muito a linha de raciocínio do trabalho.
+Tendo que pausar a atividade que está fazendo para participar de alguma cerimônia, ocasionando um desgaste mental grande.
+2. Com a alta quantidade de encontros ficamos sem tempo disponível para alguma reunião ou bate-papo extra, sendo necessário sempre realocar algo já agendado.
+3. Com a sprint muito curta e tendo tantas cerimônias semanais, ocasiona prazos muito curtos para finalizarmos atividade.
+
+`Solução proposta:`
+
+1. Aumentar o prazo da sprint para duas semanas
+2. Dividir as cerimônias que temos hoje em duas semanas
+3. Aumentar o tempo livre disponível para algum bate-papo extra, e para trabalho
+
+`Hoje nós temos a seguinte formatação:`
+
+dia | semana                                    |
+----|-------------------------------------------|
+seg | daily 1h + Retro 1h + learn 1h            |
+ter | daily 1h                                  |
+qua | daily 1h + Refina 1h                      |
+qui | daily 1h + QA 1h                          |
+sex | Planing 2h + Planing 1h30 + Happy hour 1h |
+
+Que está totalizando:
+- Organização de Sprint: 5h30
+- Dailies: 4h
+- QA: 1h
+- learn: 1h
+- happy hour: 1h
+- = 40h - 12h30 = 27h30
+- 2sem = 80h - **(25h)** = 55h
+
+`Formatação proposta:`
+
+dia | semana 1                                                             | semana 2                                                             |
+----|----------------------------------------------------------------------|-------------------------------------------------------------------------|
+seg | Daily(daily 20m HelpD 20m RefinaDev 20m) + Retro 1h                  | Daily(daily 20m HelpD 20m RefinaDev 20m) + Learn 1h                     |
+ter | Daily(daily 20m HelpD 20m RefinaDev 20m)                             | Daily(daily 20m HelpD 20m RefinaDev 20m)                                |
+qua | Daily(daily 20m HelpD 20m RefinaDev 20m)                             | Daily(daily 20m HelpD 20m RefinaDev 20m)                                |
+qui | Daily(daily 20m HelpD 20m RefinaDev 20m)                             | Daily(daily 20m HelpD 20m RefinaDev 20m)                                |
+sex | Daily(daily 20m HelpD 20m RefinaDev 20m) + QA 1h  + Happy hour 1h    | Daily(daily 20m HelpD 20m RefinaDev 20m) + Planning 3h  + Happy hour 1h |
+
+Que está totalizando:
+- Organização de Sprint: 3h Planning(prioriza+refinamento) + 1h Retro = 4h
+- Dailies: 10h
+- QA: 1h
+- Learn: 1h
+- happy hour: 2h
+- = 80h - **(18h)** = 62h
+
+***
+
 # Daily 18/03/2021
 
 > Atividades
