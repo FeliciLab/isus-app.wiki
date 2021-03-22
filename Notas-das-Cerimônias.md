@@ -1,4 +1,30 @@
-# Reunião de QA
+# Planning 22/03/2021
+
+- Foi criada um novo Milestone para a sprint 3
+- Foi criada uma página na wiki chamada Sprint Health que irá ter o registro das sprints anteriores antes de fechar
+- Foram movidos todos os cards das outras sprints para sprint 3
+- Foi adicionada labels para identificar CARDS atrasados
+
+# Helpdesk 22/03/2021
+
+- Foram organizadas e encaminhas as atividades que serão feitas na planning da tarde
+
+# Daily 22/03/2021
+
+`#453`
+  - criando as validações dos campos no formulário
+
+`#384`
+  - foi feita a implementaçãod a parte da webview/browser, e estão fazendo agora das rotas
+  - com relação ao fluxo do formulário, foi solicitada a mayara para coinversar o fluxo do figma...
+  que da a entender que se salva as informações do form e quando internet voltar ele faz a
+  requisição novamente, e essa solução é mais complicada
+
+`#368`
+  - teve um problema para resolver um erro de key nos loops de componentes
+  - foi marcada após a daily para repassar conhecimento.
+
+# Reunião de QA 18/03/2021
 
 > 1. Onde salvar as "atas" das dailies
 
