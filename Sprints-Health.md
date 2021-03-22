@@ -1,3 +1,5 @@
+Histórico das sprint passadas.
+
 | Milestone          | Open | Close | %   | Due Date   |
 |:------------------:|:----:|:-----:|:---:|:----------:|
 | Sprint Discovery 1 | 1    | 3     | 75% | 12/02/2021 |
