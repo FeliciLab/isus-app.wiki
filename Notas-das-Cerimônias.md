@@ -1,3 +1,22 @@
+# Helpdesk 23/03/2021
+
+- Tickets do FreshDesk atualizados. A partir de agora nas reuniões diárias de feedback será feito um check se tem alguma demanda nova no FreshDesk que necessite de encaminhamento, assim como, uma verificação no board do Feedback para atualização de encaminhamento.  
+- Atualmente temos 9 atividades no board de Feedback.
+
+# Daily 22/03/2021
+
+`#453`
+  - Com o mesmo status de ontem: criando as validações dos campos no formulário. 
+  - Subimos api pra produção. Identificamos e corrigimos problema no app.
+
+`#384`
+  - trabalhando na falha de conexão da Minha Saúde, Educação Permanente e Pesquisa Científica. Implementado a questão dos browsers e fazendo testes com o elmo (não segue o mesmo padrão das outras telas).
+
+`#346`
+  - pronto pra produção. Definir melhor deploy da produção. Assunto a discutir na qualidade??
+
+
+
 # Planning 22/03/2021
 
 - Foi criada um novo Milestone para a sprint 3
