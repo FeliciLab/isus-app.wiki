@@ -3,7 +3,7 @@
 - Tickets do FreshDesk atualizados. A partir de agora nas reuniões diárias de feedback será feito um check se tem alguma demanda nova no FreshDesk que necessite de encaminhamento, assim como, uma verificação no board do Feedback para atualização de encaminhamento.  
 - Atualmente temos 9 atividades no board de Feedback.
 
-# Daily 22/03/2021
+# Daily 23/03/2021
 
 `#453`
   - Com o mesmo status de ontem: criando as validações dos campos no formulário. 
