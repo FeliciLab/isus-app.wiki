@@ -1,3 +1,20 @@
+# Helpdesk 24/03/2021
+
+- Sem novos tickets.
+
+# Daily 24/03/2021
+`Hora da daily`
+- Sugestão de início da daily as 09:55h. Tempo de 5min para todos os integrantes entrarem na sala e iniciar a daily PONTUALMENTE às 10:00h. Discutir na qualidade?
+
+`#453`
+  - Em progresso. Chicão está sem internet hoje. Essa tarefa precisa ser finalizada para que a #384 dê continuidade na implementação das telas de sem conexão. Jeferson, Laysa e Rui darão continuidade.
+
+`#384`
+  - Em progresso. Estão sendo avaliados os criterios de aceitação. Tarefa vai ficar bloqueada até #453 ser finalizada. Necessário ver detalhes com Mayara sobre como prosseguir quanto as telas "SUS no Ceará" e "Materno Infantil".
+
+`#346`
+  - pronto pra produção. Definir com Chicão melhor momento pra subir.
+
 # Helpdesk 23/03/2021
 
 - Tickets do FreshDesk atualizados. A partir de agora nas reuniões diárias de feedback será feito um check se tem alguma demanda nova no FreshDesk que necessite de encaminhamento, assim como, uma verificação no board do Feedback para atualização de encaminhamento.  
