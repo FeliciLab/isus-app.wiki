@@ -6,6 +6,9 @@
 `Hora da daily`
 - Sugestão de início da daily as 09:55h. Tempo de 5min para todos os integrantes entrarem na sala e iniciar a daily PONTUALMENTE às 10:00h. Discutir na qualidade?
 
+`Atualização de SDK Tools Android`
+- Hoje pela manhã atualizamos SDK Tools Android como sugerido pelo Chicão. Resolvemos também pendências das atualizações (Laysa, Rui e Jeferson).
+
 `#453`
   - Em progresso. Chicão está sem internet hoje. Essa tarefa precisa ser finalizada para que a #384 dê continuidade na implementação das telas de sem conexão. Jeferson, Laysa e Rui darão continuidade.
 
