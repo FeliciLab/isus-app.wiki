@@ -1,3 +1,16 @@
+# Daily 29/03/2021
+
+> Daily
+
+- As atividades em ready for production estão no homolog, só não foram pra produção;
+- Vamos tentar finalizar as atividades em progresso hoje para amanhã. 
+Caso atividades não tenha bom andamento, iremos trocar as atividades para fazer atividaes mais simples que estão no TODO
+
+> HelpDesk
+
+- Atividade Manejo Clinico Covid-19 não esta abrindo na versão 3.15.6. 
+Verificado que está funcionando coretamente e aguardar novas atualizações para informar nova versão.
+
 # Helpdesk 24/03/2021
 
 - Sem novos tickets.
