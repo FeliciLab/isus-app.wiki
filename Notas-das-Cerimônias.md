@@ -1,3 +1,17 @@
+# Daily 31/03/2021
+
+> Daily
+
+- Ready for production: duas atividades. 
+- #463: Pronta pra deskcheck. Equipe vai fazer hoje.
+- #453: Força tarefa será feita pra dar seguimento nessa tarefa. Falta finalizar form, criar inputs e enviar.
+- #384, #466, #465 e #345: bloqueadas aguardando #453.
+- #476 - não e tarefa do front. Deve ser fechada e aberta nova issue na api. Para evitar problemas futuros uma coluna deve ser adicionada ao banco para prover ordenação e não utilizar o id do banco. @chicaothiago vai reescrever a tarefa.
+
+> HelpDesk
+
+- Problema com cpf. Checar no keycloack e banco do iSUS. Se houver tempo será feito hoje.
+
 # Daily 29/03/2021
 
 > Daily
