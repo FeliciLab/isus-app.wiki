@@ -1,3 +1,14 @@
+# Daily 07/04/2021
+
+> Daily
+
+- Foi criadas labels: Play Store (para deploy em produção na playstore) e App Store (para deploy em produção na appstore);
+- Finaliza atividade 453
+
+> Helpdesk e Refina
+
+- N/A
+
 # Daily 31/03/2021
 
 > Daily
