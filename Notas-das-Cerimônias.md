@@ -1,3 +1,13 @@
+# Daily 08/04/2021
+
+> Daily
+
+- Atividade 453 em teste. Atualizada issue (critérios de aceite e escopo). Falta validar de CPF esta cadastrado no sistema antes de prosseguir e bloquear a edição de e-mail. @Chicão vai verificar como será feito UP pra AppStore já que é necessário uma máquina MAC.
+
+> Helpdesk e Refina
+
+- N/A
+
 # Daily 07/04/2021
 
 > Daily
