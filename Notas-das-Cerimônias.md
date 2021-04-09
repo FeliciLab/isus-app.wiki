@@ -1,3 +1,16 @@
+# Daily 09/04/2021
+
+> Daily
+
+- #453 está concluida na develop esperando ser compilada para beta
+- #384 alinhar a abordagem do modal com o CHicão
+- #466 está criando um construtor modelo para a pessoa 
+- #345 ficou para o refinadev a discussão sobre alguns problemas encontrado com o analitics
+
+> HelpDesk
+
+- Ficou basicamente somente as atividades do Marcos a serem analisadas
+
 # Daily 08/04/2021
 
 > Daily
