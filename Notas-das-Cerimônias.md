@@ -1,3 +1,16 @@
+# Daily 13/04/2021
+
+> Daily
+
+- Chicão vai atualizar board de ToDo.
+- #384 - Rui: problema com o contador de conexão. Em progresso.
+- #345 - Laysa e Jeferson: em progresso. problema em resgatar setores. 
+
+
+> HelpDesk
+
+- N/A
+
 # Daily 09/04/2021
 
 > Daily
