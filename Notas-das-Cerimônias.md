@@ -1,3 +1,12 @@
+# Daily 14/04/2021
+
+- #466 - Chicão está trabalhando na parte do backend para adaptar a lógica/modelo de dados tanto no front quanto no back que não estava sendo feita antes. Na pasta modelo, tem essa forma de representação.
+- #384 - o Rui ficará analisando soluções para contagem de tentativas no dialog que aparece no formlogin.js.
+- #345 -Laysa e Jeferson continuarão nos testes do analytics por meio do mock das funções criadas. 
+
+> Help Desk e Refina
+- N/A
+
 # Daily 13/04/2021
 
 > Daily
