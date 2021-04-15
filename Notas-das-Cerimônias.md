@@ -1,3 +1,14 @@
+# Daily 15/04/2021
+
+- #Ready for production - Priorizar atualização do IOS. Chicão vai checar com Victor para resolver hoje ou amanhã.
+- #Pronto pra Beta Test - aguardar um pouco. priorizar produção.
+- #384 - Rui finalizando atividade.
+- #345 - Laysa fazendo testes do envio da label do analytics ao finalizar a edição.
+- #466 - Criou modelo para form com objetivo de alinhar form keycloack e form iSUS. Atividade Finalizada. Reunião no refina para verificar impacto nas demais atividades em progresso.
+
+> Help Desk e Refina
+- N/A
+
 # Daily 14/04/2021
 
 - #466 - Chicão está trabalhando na parte do backend para adaptar a lógica/modelo de dados tanto no front quanto no back que não estava sendo feita antes. Na pasta modelo, tem essa forma de representação.
