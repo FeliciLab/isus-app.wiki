@@ -1,3 +1,15 @@
+# Daily 20/04/2021
+
+- Está agendado para as 14h fazer o deploy no iOS
+- #162 - Não teve muito andamento por questões pessoais,
+mas aproveitou-se ao mesmo tempo para testar atualizar o Laravel
+da API para a versão 8
+- #384 - Teve um problema no dia anterior com a rede do computador.
+Ficou de olhar hoje "reenviar" o formulário de login.
+- #345 - Teve bons avanços no 'tageamento' do profissional.
+Falta somente um critério de aceite para finalizar. Após
+irá iniciar os testes unitário.
+
 # Daily 15/04/2021
 
 - #Ready for production - Priorizar atualização do IOS. Chicão vai checar com Victor para resolver hoje ou amanhã.
