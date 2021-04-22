@@ -1,3 +1,14 @@
+# Daily 22/04/2021
+
+- #Ready for production - Foi aprovada a versão no iOS, versão em produção.
+- #Pronto pra Beta Test - aguardar um pouco. Priorizar produção.
+- #162 - Não foi possível se dedicar muito a esta tarefa devido ao deploy da versão 3.15.10 para o iOS.
+- #384 - Foram analisadas as mensagens de erros relacionadas a autenticação do usuário. Foi feito os testes do dialog de erro de conexão, que não apresentou problemas. Irá trabalhar, portanto, na parte de sem conexão da seção bottomTabs (minha saúde, educação permanente e pesquisa científica).
+- #345 - Tarefa do analytics terminada, faltando, apenas, o TDD.
+
+> Help Desk e Refina Dev
+- N/A
+
 # Daily 20/04/2021
 
 - Está agendado para as 14h fazer o deploy no iOS
