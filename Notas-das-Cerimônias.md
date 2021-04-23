@@ -1,3 +1,30 @@
+# Reunião de qualidade 23/04/2021
+
+> Reescrita de atividade
+
+- Analisar ao ler uma atividade "antiga" se ela merece ser quebrada me outras.
+  - Quais são os pontos chaves que a ativiadade entrega?
+  - Visar que a atividade deve-se entregar o mínimo possível de valor.
+- Após a daily, vale-se sempre observar se a atividade é muito complexa.
+- Ler com calma e analisar se a atividade contém uma entrega mínima ou está muito comeplexa.
+
+> Testes
+
+- Um pensamento mais na usabilidade do app, ao invés da execução do código
+- Estudar a aplicabilidade do BDD na escritas dos testes
+
+> Deploy / Produção
+
+- Toda segunda de 9h as 10h
+
+
+> Não deu tempo, mas seria bom
+
+- Conjunto de entrega de funcionalidade
+- Entregas planejadas
+
+---
+
 # Daily 23/04/2021
 
 - #Ready for production - Atividades do card movida para production
@@ -9,6 +36,8 @@
 > Help Desk e Refina Dev
 - N/A
 
+---
+
 # Daily 22/04/2021
 
 - #Ready for production - Foi aprovada a versão no iOS, versão em produção.
@@ -19,6 +48,8 @@
 
 > Help Desk e Refina Dev
 - N/A
+
+---
 
 # Daily 20/04/2021
 
@@ -32,6 +63,8 @@ Ficou de olhar hoje "reenviar" o formulário de login.
 Falta somente um critério de aceite para finalizar. Após
 irá iniciar os testes unitário.
 
+---
+
 # Daily 15/04/2021
 
 - #Ready for production - Priorizar atualização do IOS. Chicão vai checar com Victor para resolver hoje ou amanhã.
@@ -42,6 +75,8 @@ irá iniciar os testes unitário.
 
 > Help Desk e Refina
 - N/A
+
+---
 
 # Daily 14/04/2021
 
@@ -65,6 +100,8 @@ irá iniciar os testes unitário.
 
 - N/A
 
+---
+
 # Daily 09/04/2021
 
 > Daily
@@ -78,6 +115,8 @@ irá iniciar os testes unitário.
 
 - Ficou basicamente somente as atividades do Marcos a serem analisadas
 
+---
+
 # Daily 08/04/2021
 
 > Daily
@@ -87,6 +126,8 @@ irá iniciar os testes unitário.
 > Helpdesk e Refina
 
 - N/A
+
+---
 
 # Daily 07/04/2021
 
@@ -98,6 +139,8 @@ irá iniciar os testes unitário.
 > Helpdesk e Refina
 
 - N/A
+
+---
 
 # Daily 31/03/2021
 
@@ -113,6 +156,8 @@ irá iniciar os testes unitário.
 
 - Problema com cpf. Checar no keycloack e banco do iSUS. Se houver tempo será feito hoje.
 
+---
+
 # Daily 29/03/2021
 
 > Daily
@@ -125,6 +170,8 @@ Caso atividades não tenha bom andamento, iremos trocar as atividades para fazer
 
 - Atividade Manejo Clinico Covid-19 não esta abrindo na versão 3.15.6. 
 Verificado que está funcionando coretamente e aguardar novas atualizações para informar nova versão.
+
+---
 
 # Helpdesk 24/03/2021
 
@@ -146,6 +193,8 @@ Verificado que está funcionando coretamente e aguardar novas atualizações par
 `#346`
   - pronto pra produção. Definir com Chicão melhor momento pra subir.
 
+---
+
 # Helpdesk 23/03/2021
 
 - Tickets do FreshDesk atualizados. A partir de agora nas reuniões diárias de feedback será feito um check se tem alguma demanda nova no FreshDesk que necessite de encaminhamento, assim como, uma verificação no board do Feedback para atualização de encaminhamento.  
@@ -163,7 +212,7 @@ Verificado que está funcionando coretamente e aguardar novas atualizações par
 `#346`
   - pronto pra produção. Definir melhor deploy da produção. Assunto a discutir na qualidade??
 
-
+---
 
 # Planning 22/03/2021
 
@@ -172,9 +221,13 @@ Verificado que está funcionando coretamente e aguardar novas atualizações par
 - Foram movidos todos os cards das outras sprints para sprint 3
 - Foi adicionada labels para identificar CARDS atrasados
 
+---
+
 # Helpdesk 22/03/2021
 
 - Foram organizadas e encaminhas as atividades que serão feitas na planning da tarde
+
+---
 
 # Daily 22/03/2021
 
@@ -190,6 +243,8 @@ Verificado que está funcionando coretamente e aguardar novas atualizações par
 `#368`
   - teve um problema para resolver um erro de key nos loops de componentes
   - foi marcada após a daily para repassar conhecimento.
+
+---
 
 # Reunião de QA 18/03/2021
 
