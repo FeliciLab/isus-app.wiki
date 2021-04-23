@@ -1,7 +1,7 @@
 # Daily 23/04/2021
 
 - #Ready for production - Atividades do card movida para production
-- #Pronto pra Beta Test - Aguardando atividades atualizada a api de produção será enviada as atividades.
+- #Pronto pra Beta Test - Aguardando atualizar a api de produção para enviar as atividades para produção.
 - #162 - Não foi possível se dedicar muito a esta tarefa devido ao bug no editar informações (BUG do editar informações já corrigido).
 - #384 - Conversou com Mayara a respeito da logica do fluxo da tela sem conexão para verificar possiveis mudanças na atividades. Agendamento de pareamento para atividade.
 - #345 - Tarefa do analytics terminada, faltando, apenas testes unitários. 
