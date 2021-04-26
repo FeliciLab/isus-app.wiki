@@ -1,3 +1,14 @@
+# Daily 26/04/2021
+
+- #Ready for Production - #163 - falta subir.
+- #162 - em progresso com Chicão.
+- #384 - em progresso. Rui esta fazendo merge/rebase. Tarefa será dividida, pois é muito grande. Previsão: hoje a tarde.
+- #345 - pronta. aguardando o deskcheck. Vai ser feito hoje.
+
+> Help Desk e Refina Dev
+- N/A
+
+---
 # Reunião de qualidade 23/04/2021
 
 > Reescrita de atividade
