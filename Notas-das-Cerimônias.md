@@ -11,6 +11,7 @@
 > Help Desk e Refina Dev
 - N/A
 
+---
 # Daily 26/04/2021
 
 - #Ready for Production - #163 - falta subir.
