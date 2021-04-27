@@ -1,3 +1,16 @@
+# Daily 27/04/2021
+
+- #Ready for Production - #163 - atividade aguardando para subir, adicionada tag blocked.
+- #Ready to Beta Test - aguardando subir atividades para homologação (em atraso).
+- #162 - em progresso com Chicão.
+- #485 - pronta. movida para ready to Beta Test.
+- #487 - em progresso com Jéferson.
+- #494 - em progresso com Rui.
+- #478 - Laysa vai analisar o bug apresentado pela tarefa.
+
+> Help Desk e Refina Dev
+- N/A
+
 # Daily 26/04/2021
 
 - #Ready for Production - #163 - falta subir.
