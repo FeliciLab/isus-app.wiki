@@ -1,3 +1,19 @@
+# Daily 28/04/2021
+
+> Daily
+- #Ready for Production => atividade #163 está bloqueada aguardando atividades do front para poder subir.
+- #Ready to Beta Test => agendado para subir as atividades para homologação no período da tarde.
+- #162 - está sendo realizada os testes BDD para sua conclusão.
+- #489 - aguardando kickOff ou melhor compreensão da atividade.
+- #494 - será movida para TODO devido a complexidade do problema.
+- #492 - movida para em progresso (_in progress_) para ser feita os testes BDD.
+- #478 - resolvido o bug e já está pronta para subir para homologação (_Ready To Test Environment_).
+
+> Help Desk e Refina Dev
+- N/A
+
+---
+
 # Daily 27/04/2021
 
 - #Ready for Production - #163 - atividade aguardando para subir, adicionada tag blocked.
