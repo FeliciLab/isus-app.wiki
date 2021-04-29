@@ -1,3 +1,14 @@
+# Daily 29/04/2021
+
+- #Ready for Production - Realizado deploy 28/04/2021. Android aguardando atualização da API para completar atualização. Houve problemas com deploy no IoS devido a atualizações do sdk, Chicão está trabalhando neste problema como carácter de urgência.
+- #483 - Jéferson agendou kicoffe da atividade com Chicão no refina.
+- #492 - em progresso com Rui.
+
+
+> Help Desk e Refina Dev
+- N/A
+
+---
 # Daily 28/04/2021
 
 > Daily
