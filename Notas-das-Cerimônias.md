@@ -1,7 +1,7 @@
 # Daily 30/04/2021
 
 - #483 - Jéferson trabalhando no retorno de informações da api(arquivo json) para enviar para o banners.
-- #492 - Rui em estudo para realizar as atividades de teste da atividade.
+- #492 - Rui em estudo para realizar testes da atividade.
 - #495 - Chicão trabalhando no processo de deploy do IoS como carácter de urgência.
 
 > Help Desk e Refina Dev
