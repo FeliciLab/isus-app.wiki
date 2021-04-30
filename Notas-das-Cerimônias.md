@@ -1,3 +1,13 @@
+# Daily 30/04/2021
+
+- #483 - Jéferson trabalhando no retorno de informações da api(arquivo json) para enviar para o banners.
+- #492 - Rui em estudo para realizar as atividades de teste da atividade.
+- #495 - Chicão trabalhando no processo de deploy do IoS como carácter de urgência.
+
+> Help Desk e Refina Dev
+- N/A
+
+---
 # Daily 29/04/2021
 
 - #Ready for Production - Realizado deploy 28/04/2021. Android aguardando atualização da API para completar atualização. Houve problemas com deploy no IoS devido a atualizações do sdk, Chicão está trabalhando neste problema como carácter de urgência.
