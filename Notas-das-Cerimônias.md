@@ -1,3 +1,18 @@
+#Sprint Discovery 03/05/2021
+
+- Visão geral sobre atividades em andamento: 
+- Ready to Beta Test - Versão 16 travada devido erro no deploy IoS (Chicão está trabalhando neste problema como carácter de urgência).
+- #483 - Jéferson vai realizar pareamento para avanço da atividade.
+- #492 - em progresso com Rui.
+- #495 - Tarefa relacionada ao deploy.
+
+- Devido atraso com deploy e dificuldades com implementações dos testes unitários  das atividades, não foram adicionadas novas tarefas ao board de iSUS. Não seria viável adicionar mais atividade ao board do iSUS até resolver os problemas citados, isto causaria um "atolamento" de atividades no board dentro da sprint atual.
+
+> Help Desk e Refina Dev
+- N/A
+
+---
+
 # Daily 30/04/2021
 
 - #483 - Jéferson trabalhando no retorno de informações da api(arquivo json) para enviar para o banners.
