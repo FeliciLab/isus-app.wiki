@@ -1,4 +1,4 @@
-#Sprint Discovery 03/05/2021
+# Sprint Discovery 03/05/2021
 
 - Visão geral sobre atividades em andamento: 
 - Ready to Beta Test - Versão 16 travada devido erro no deploy IoS (Chicão está trabalhando neste problema como carácter de urgência).
