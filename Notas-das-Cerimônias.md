@@ -1,6 +1,5 @@
 # Daily 06/05/2021
-**Ready for production**
-Proposto uma solução para a problemática da queda do aplicativo ao realizar deploy da api. Issue será criado.
+- #Ready for production - Proposto uma solução para a problemática da queda do aplicativo ao realizar deploy da api. Issue será criado.
 
 - #496 - Atividade em andamento, realizado alteração no layout devido problemas com deploy do IOS. Aguardando retorno de Mayara sobre a alteração.
 - #483 - Realizada atualização no arquivo json da api. Em andamento com adequação dos testes.
