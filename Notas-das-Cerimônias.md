@@ -1,12 +1,11 @@
 # Daily 05/05/2021
 
-**Ready for production**
-Não podemos mandar ainda. , mas foi recusada para subir para loja.
-Problema: gui do cadastro profissional fica com o botão concluir por cima do dropdown "em que setor você está atuando...", "não está responsivo".
-
+- #_Ready for Production_ - Não podemos mandar ainda. , mas foi recusada para subir para loja. Problema: gui do cadastro profissional fica com o botão concluir por cima do dropdown "em que setor você está atuando...", "não está responsivo".
 - #483 - Em andamento da atividade trabalhando esperando mais informações a respeito da api para enviar para o banners.
 - #492 - Foi realizada a análise da ferramenta testing-library com relação a ser possível a abordagem de BDD. Segundo a comunidade da biblioteca de testes (testing-library), no geral, a biblioteca foi desenvolvida para o processo ágil Behavior Driven Development (BDD).
 - #495 - Problema do build do iOS foi solucionado (o target foi adicionado no arquivo podfile dentro do iOS).
+
+
 
 > Help Desk e Refina Dev
 - N/A
