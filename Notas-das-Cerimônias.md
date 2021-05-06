@@ -1,3 +1,4 @@
+# Daily 06/05/2021
 **Ready for production**
 Proposto uma solução para a problemática da queda do aplicativo ao realizar deploy da api. Issue será criado.
 
