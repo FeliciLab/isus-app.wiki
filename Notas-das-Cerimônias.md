@@ -1,3 +1,14 @@
+**Ready for production**
+Proposto uma solução para a problemática da queda do aplicativo ao realizar deploy da api. Issue será criado.
+
+- #496 - Atividade em andamento, realizado alteração no layout devido problemas com deploy do IOS. Aguardando retorno de Mayara sobre a alteração.
+- #483 - Realizada atualização no arquivo json da api. Em andamento com adequação dos testes.
+- #492 - Devido problemas com testes, decidiu deixar a atividade com débito técnico e criar atividade para isto. Será realizado desk check da atividade hoje. 
+
+> Help Desk e Refina Dev
+- N/A
+
+---
 # Daily 05/05/2021
 
 - #_Ready for Production_ - Não podemos mandar ainda, pois foi recusada para subir para loja. Problema: gui do cadastro profissional fica com o botão concluir por cima do dropdown "em que setor você está atuando...", "não está responsivo".
