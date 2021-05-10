@@ -1,3 +1,14 @@
+# Daily 10/05/2021
+
+- #Ready for production - Aguardando desk Check de todas atividades para subir. Será feito hoje com Chicão e Mayara.
+- #483 - Jéferson estudando como adaptar os testes atuais dos banners para a nova estrutura de banners.
+- #494,493 - Atividades em andamento, Rui trabalhando numa nova arquitetura para as telas "sem conexão".
+- #492 - aguardando desk check.
+
+> Help Desk
+- N/A
+
+---
 # Daily 06/05/2021
 
 - #Ready for production - Proposto uma solução para a problemática da queda do aplicativo ao realizar deploy da api. Issue será criado.
