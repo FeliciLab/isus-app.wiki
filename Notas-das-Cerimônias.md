@@ -1,3 +1,12 @@
+# Daily 11/05/2021
+
+- #483 - cotinua trabalhando nos tests.
+- #494 - abordagem de goBack não deu certo. trabalhando em uma nova solução para redirecionar a tela.
+
+> Help Desk
+- N/A
+
+---
 # Daily 10/05/2021
 
 - #Ready for production - Aguardando desk Check de todas atividades para subir. Será feito hoje com Chicão e Mayara.
