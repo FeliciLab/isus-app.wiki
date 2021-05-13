@@ -1,3 +1,14 @@
+# Daily 13/05/2021
+Ready for production - Atividades aguardando deploy IoS(continua com problemas).
+waiting QA - Realizado todos os testes e movido para ready for production
+
+- #483 - continua trabalhando nos testes.
+- #478 - Rui trabalhando na resolução do bug.
+
+> Help Desk
+- N/A
+
+---
 # Daily 11/05/2021
 
 - #483 - cotinua trabalhando nos tests.
