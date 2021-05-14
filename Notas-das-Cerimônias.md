@@ -24,8 +24,8 @@ Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 
 # Daily 12/05/2021
 
-#483 - continua nos estudos dos testes.
-#494 - foi voltada a abordagem de adicionar a sem conexão em cada feature que for feita. Isso devido ao fluxo da atividade. Está sendo feito o estudo de como capturar o pressionar das topTabs.
+- #483 - continua nos estudos dos testes.
+- #494 - foi voltada a abordagem de adicionar a sem conexão em cada feature que for feita. Isso devido ao fluxo da atividade. Está sendo feito o estudo de como capturar o pressionar das topTabs.
 
 > Help Desk
 - N/A
