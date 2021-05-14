@@ -1,3 +1,14 @@
+# Daily 14/05/2021
+Ready for production - Atividades aguardando deploy IoS(continua com problemas).
+
+- #501 - Chicão gerando relatório de importância do BitRise para contratação do plano pago 
+- #483 - trabalhando nos testes TDD, falta somente testes de comportamento banner IDSaúde.
+- #478 - Rui trabalhando na resolução do bug.
+
+> Help Desk
+- N/A
+
+---
 # Daily 13/05/2021
 - #Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 - #waiting QA - Realizado todos os testes e movido para ready for production
