@@ -9,6 +9,7 @@ Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 - N/A
 
 ---
+
 # Daily 13/05/2021
 - #Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 - #waiting QA - Realizado todos os testes e movido para ready for production
@@ -20,6 +21,17 @@ Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 - N/A
 
 ---
+
+# Daily 12/05/2021
+
+#483 - continua nos estudos dos testes.
+#494 - foi voltada a abordagem de adicionar a sem conexão em cada feature que for feita. Isso devido ao fluxo da atividade. Está sendo feito o estudo de como capturar o pressionar das topTabs.
+
+> Help Desk
+- N/A
+
+---
+
 # Daily 11/05/2021
 
 - #483 - cotinua trabalhando nos tests.
