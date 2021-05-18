@@ -1,3 +1,13 @@
+# Daily 18/05/2021
+Ready for production - Atividades aguardando deploy IoS.
+
+- #478 - Resolvido bug na tela Fale conosco. Movida para Ready to Beta Test.
+- #489 - Reescrevendo critérios de aceitação da atividade.
+
+> ISUS APP - FEEDBACK
+- #473 - Atividade em refinamento. Aguardando retorno de análise de atividade.
+
+---
 # Daily 14/05/2021
 Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 
