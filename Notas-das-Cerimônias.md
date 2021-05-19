@@ -1,16 +1,29 @@
-# Daily 18/05/2021
-Ready for production - Atividades aguardando deploy IoS.
+# Daily 19/05/2021
 
+- #Ready to Beta Test - É para ser toda segunda.
+- #489 - Em andamento.
+- #360 - Foi finalizada. Aguardando desk check.
+- #504 - Aguardando aprovação do design para realizar o desk check da tarefa.
+
+> Help Desk
+- N/A
+
+---
+
+# Daily 18/05/2021
+
+- #Ready for production - Atividades aguardando deploy IoS.
 - #478 - Resolvido bug na tela Fale conosco. Movida para Ready to Beta Test.
 - #489 - Reescrevendo critérios de aceitação da atividade.
 
-> ISUS APP - FEEDBACK
+> Help Desk
 - #473 - Atividade em refinamento. Aguardando retorno de análise de atividade.
 
 ---
-# Daily 14/05/2021
-Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 
+# Daily 14/05/2021
+
+- #Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 - #501 - Chicão gerando relatório de importância do BitRise para contratação do plano pago 
 - #483 - trabalhando nos testes TDD, falta somente testes de comportamento banner IDSaúde.
 - #478 - Rui trabalhando na resolução do bug.
@@ -21,9 +34,9 @@ Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 ---
 
 # Daily 13/05/2021
+
 - #Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 - #waiting QA - Realizado todos os testes e movido para ready for production
-
 - #483 - continua trabalhando nos testes.
 - #478 - Rui trabalhando na resolução do bug.
 
@@ -51,6 +64,7 @@ Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 - N/A
 
 ---
+
 # Daily 10/05/2021
 
 - #Ready for production - Aguardando desk Check de todas atividades para subir. Será feito hoje com Chicão e Mayara.
@@ -62,6 +76,7 @@ Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 - N/A
 
 ---
+
 # Daily 06/05/2021
 
 - #Ready for production - Proposto uma solução para a problemática da queda do aplicativo ao realizar deploy da api. Issue será criado.
@@ -73,6 +88,7 @@ Ready for production - Atividades aguardando deploy IoS(continua com problemas).
 - N/A
 
 ---
+
 # Daily 05/05/2021
 
 - #_Ready for Production_ - Não podemos mandar ainda, pois foi recusada para subir para loja. Problema: gui do cadastro profissional fica com o botão concluir por cima do dropdown "em que setor você está atuando...", "não está responsivo".
