@@ -1,3 +1,15 @@
+# Daily 20/05/2021
+
+Ready for production - Atividades aguardando deploy IoS.
+
+- #360 - Atividade concluida e feita desk check. Movida para Ready to Beta Test.
+- #489 - Trabalhando no desenvolvimento dos testes. Rui pareando com Jéferson na atividade.
+- #504 - Aguardando feedback da UX para prosseguir.
+
+> Help Desk
+- N/A
+
+---
 # Daily 19/05/2021
 
 - #Ready to Beta Test - É para ser toda segunda.
