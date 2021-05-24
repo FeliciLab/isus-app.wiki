@@ -1,3 +1,14 @@
+# Daily 24/05/2021
+
+Ready for production - Atividades aguardando deploy IoS.
+
+- #489 - TextInputMask foi desabilitado e foi criado uma função para tal (Chicão). Trabalhando no desenvolvimento dos testes. Trocou biblioteca do Paper pelo nativo. Rui pareando com Jéferson e Laysa na atividade.
+- #504 - Aguardando feedback da UX para prosseguir. Chicão vai checar com Mayara.
+
+> Help Desk
+- N/A
+
+---
 # Daily 21/05/2021
 
 Ready for production - Atividades aguardando deploy IoS.
