@@ -1,3 +1,25 @@
+# Daily 26/05/2021
+
+Ready for production - Atividades aguardando deploy IoS.
+
+- #489 - Trabalhando no desenvolvimento dos testes. 
+- #504 - Aguardando feedback da UX para prosseguir. Atividade bloqueada.
+
+> Help Desk
+- N/A
+
+---
+# Daily 25/05/2021
+
+Ready for production - Atividades aguardando deploy IoS.
+
+- #489 - Trabalhando no desenvolvimento dos testes. 
+- #504 - Aguardando feedback da UX para prosseguir.
+
+> Help Desk
+- N/A
+
+---
 # Daily 24/05/2021
 
 Ready for production - Atividades aguardando deploy IoS.
