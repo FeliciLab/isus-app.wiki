@@ -1,3 +1,14 @@
+# Daily 01/06/2021
+
+Ready for production - Atividades aguardando deploy IoS (Chicão focado nesta atividade).
+
+- #489 - Trabalhando no desenvolvimento dos testes do botão. 
+- #353 - em andamento, pautas a definir no refina. 
+
+> Help Desk
+- N/A
+
+---
 # Daily 26/05/2021
 
 Ready for production - Atividades aguardando deploy IoS.
