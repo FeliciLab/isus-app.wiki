@@ -1,6 +1,7 @@
 # Daily 07/06/2021
 
 Ready for production - Atividades aguardando deploy IoS.
+
 Ready to Beta Test - provavel de ser compulado na versão 18.4 esta semana.
 
 - #489 - Trabalhando no desenvolvimento dos testes. 
