@@ -2,7 +2,7 @@
 
 Ready for production - Atividades aguardando deploy IoS.
 
-Ready to Beta Test - provavel de ser compulado na versão 18.4 esta semana.
+Ready to Beta Test - provável de ser compilado na versão 18.4 esta semana
 
 - #489 - Trabalhando no desenvolvimento dos testes. 
 - #508 - Realizado kickoff da atividade.
