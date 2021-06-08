@@ -3,7 +3,7 @@
 Ready for production - Aguardando testar em um aparelho IoS para validar o deploy.
 
 - #489 - Trabalhando e estudando o desenvolvimento dos testes. 
-- #508 - Realizada tarefa. Faltando somentes testes.
+- #508 - Realizada tarefa. Faltando somente testes.
 
 > Help Desk
 
