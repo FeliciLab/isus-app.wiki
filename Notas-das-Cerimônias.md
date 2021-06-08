@@ -1,3 +1,13 @@
+# Daily 08/06/2021
+
+Ready for production - Aguardando testar em um aparelho IoS para validar o deploy.
+
+- #489 - Trabalhando e estudando o desenvolvimento dos testes. 
+- #508 - Realizada tarefa. Faltando somentes testes.
+
+> Help Desk
+
+---
 # Daily 07/06/2021
 
 Ready for production - Atividades aguardando deploy IoS.
