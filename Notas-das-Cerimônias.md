@@ -1,3 +1,13 @@
+# Daily 09/06/2021
+
+Ready for production - Aguardando testar em um aparelho IoS para validar o deploy.
+
+- #489 - Trabalhando no desenvolvimento dos testes. Campo município está undefined. Após finalizar município vai para a parte final, botão.
+- #508 - Realizada tarefa. Montando JSON para realizar teste de funcionamento do código. Em seguida, testes automatizados.
+
+> Help Desk
+
+---
 # Daily 08/06/2021
 
 Ready for production - Aguardando testar em um aparelho IoS para validar o deploy.
