@@ -1,3 +1,14 @@
+# Daily 11/06/2021
+
+Ready for production - Ios - imagem nao aparece o login. Camila testou. Aguardando tarefa do toDo (bug imagem) para subir novamente.
+
+- #489 - Trabalhando no desenvolvimento dos testes. Campo município funcionou. Trabalhando agora na parte final, o botão.
+- #508 - Realizada tarefa. Testes automatizados em andamento. Precisa alinhar critérios de aceite para os testes.
+- #168 - Criada tabela chave valor para salvar as opções e criando seed.
+
+> Help Desk
+
+---
 # Daily 10/06/2021
 
 Ready for production - Aguardando testar em um aparelho IoS para validar o deploy.
