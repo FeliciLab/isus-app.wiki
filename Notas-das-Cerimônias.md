@@ -1,3 +1,13 @@
+# Daily 15/06/2021
+
+- #489 - Em desenvolvimento.
+- #508 - Em desenvolvimento.
+- #168 - Em desenvolvimento.
+
+> Help Desk
+- N/A
+
+---
 # Daily 11/06/2021
 
 Ready for production - Ios - imagem nao aparece o login. Camila testou. Aguardando tarefa do toDo (bug imagem) para subir novamente.
