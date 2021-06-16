@@ -1,3 +1,14 @@
+# Daily 16/06/2021
+
+Ready for production - Corrigido botão enviar imagem do fale conosco, feito deploy e testado no android. 
+
+- #489 - Realizando testes para botão.
+- #508 - Realizando testes das imagens do card ELMO.
+- #168 - Atividade em progresso.
+
+> Help Desk
+
+---
 # Daily 15/06/2021
 
 - #489 - Em desenvolvimento.
