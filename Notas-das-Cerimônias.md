@@ -1,3 +1,14 @@
+# Daily 17/06/2021
+
+- #489 - Atividade bloqueada por enquanto para dar prioridade a outras atividades(bug)
+- #505 - Iniciando implementação de testes 
+- #508 - Trabalhando em uma função que recebe apenas a String de referência da imagem e busca essa imagem no app.
+- #168 - Atividade em andamento.
+
+> Help Desk
+
+---
+
 # Daily 16/06/2021
 
 Ready for production - Corrigido botão enviar imagem do fale conosco, feito deploy e testado no android. 
