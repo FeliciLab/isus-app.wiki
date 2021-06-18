@@ -1,3 +1,14 @@
+# Daily 18/06/2021
+
+Ready for production - Encontrado bug na versão, trabalhando na resolução do mesmo para o deploy.
+
+- #505 - Atividade retorna para To Do enquanto resolve um bug que apareceu recentemente. Será criada a atividade do bug.
+- #508 - Atividade finalizada utilizando o arquivo Mock, aguardar atividade da parte da api finalizar para testar e validar a tarefa.
+- #168 - Atividade em andamento.
+
+> Help Desk
+
+---
 # Daily 17/06/2021
 
 - #489 - Atividade bloqueada por enquanto para dar prioridade a outras atividades(bug)
