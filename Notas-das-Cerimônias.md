@@ -1,3 +1,14 @@
+# Daily 21/06/2021
+
+Ready for production - Aguardando desk check de resolução de bugs para lançar a próxima versão.
+
+- #508 - Finalizada atividade. Enviada para Desk check.
+- #168 - Realizando testes automatizados da atividade.
+- #514 - Atividade em andamento.
+
+> Help Desk
+
+---
 # Daily 18/06/2021
 
 Ready for production - Encontrado bug na versão, trabalhando na resolução do mesmo para o deploy.
