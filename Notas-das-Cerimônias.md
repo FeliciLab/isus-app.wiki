@@ -1,3 +1,16 @@
+# Daily 22/06/2021
+
+Ready for production - Aguardando desk check de resolução de bugs para lançar a próxima versão.
+
+- #508 - Finalizada atividade. Enviada para Desk check.
+- #168 - Realizando testes automatizados da atividade.
+- #514 - Atividade bloqueada. Aguardando reunião com pessoal de design para mudar exibição do minha saúde, educação permanente e pesquisa científica para webview.
+- #515 - atividade de relatório de bugs v3. Em andamento. Laysa trabalhando.
+
+> Help Desk
+
+---
+
 # Daily 21/06/2021
 
 Ready for production - Aguardando desk check de resolução de bugs para lançar a próxima versão.
