@@ -1,3 +1,14 @@
+# Daily 23/06/2021
+
+- #515 - Ficará em stand by devido a priorização de bugs.
+- #516 - Checar qual o tipo de imagem para poder renderizar a imagem conforme o componente adequado do react-native.
+- #171 - Hj a tarde será trabalhada esta abordagem.
+- #517 - Foi feita o kickoff hoje, mas já será fechada esta atividade por conta de uma pequena atualização a ser feita na api que solucionará a issue.
+
+> Help Desk
+- N/A
+
+---
 # Daily 22/06/2021
 
 Ready for production - Aguardando desk check de resolução de bugs para lançar a próxima versão.
