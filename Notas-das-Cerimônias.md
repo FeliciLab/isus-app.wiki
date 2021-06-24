@@ -1,3 +1,16 @@
+# Daily 24/06/2021
+
+Ready for production - Aguardando resolução de bugs para lançar a próxima versão.
+
+- #515 - Relatórios de bugs sendo resolvidos atualmente.
+- #516 - Atividade concluída. 
+- #514 - Configurando ambiente para trabalhar nesta atividade e realizar o testes do bug.
+- #489 - Atividade retornada para in progress, em estudos para realizar os testes do botão “salvar”.
+
+> Help Desk
+- N/A
+
+---
 # Daily 23/06/2021
 
 - #515 - Ficará em stand by devido a priorização de bugs.
