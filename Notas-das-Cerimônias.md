@@ -1,3 +1,14 @@
+# Daily 25/06/2021
+
+Ready for production - será realizada bild para o android após desk check de develop e validação.
+
+- #514 - Informado algumas distorções nos conteúdos exibidos, no entanto não cabe ao isus criação e formatação do wordpress para exibição. A atividade está pronta. Movida para desk check.
+- #489 - Trabalhando no teste da rota /user. 
+
+> Help Desk
+- N/A
+
+---
 # Daily 24/06/2021
 
 Ready for production - Aguardando resolução de bugs para lançar a próxima versão.
