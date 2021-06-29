@@ -1,3 +1,13 @@
+# Daily 29/06/2021
+
+Ready for production - Deploy de android bem sucedido. Deploy do IOS com problemas para usar exibir todas as imagens que exigem http.
+ 
+- #489 - em andamento.
+
+> Help Desk
+- N/A
+
+---
 # Daily 25/06/2021
 
 Ready for production - será realizada bild para o android após desk check de develop e validação.
