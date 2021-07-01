@@ -1,3 +1,14 @@
+# Daily 30/06/2021
+
+Ready for production - Deploy de android bem sucedido. Deploy do IOS subiu e voltou com problema no Apptrack e um botão que está fora do padrão (por cima dos demais componentes).
+ 
+- #489 - Botão não pode ser testado, pois a função não é testável. Tarefa sera finalizada com debito técnico para testar so botão de ação do submit. aguardando deskCheck. Previsão: hoje.
+- #505 - Faltando realização de três testes: rota de perfil conectado, rota de perfil não conectado e rota do Compartilhar. Será visto no refina.
+
+> Help Desk
+- N/A
+
+---
 # Daily 29/06/2021
 
 Ready for production - Deploy de android bem sucedido. Deploy do IOS com problemas para usar exibir todas as imagens que exigem http.
