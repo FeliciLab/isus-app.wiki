@@ -1,6 +1,6 @@
 # Daily 02/07/2021
 
-Ready for production - Deploy IoS retornou. Será realizado estudo das resolver as dependências solicitadas pelo apple.
+Ready for production - Deploy IoS retornou. Será realizado estudo para resolver as dependências solicitadas pelo apple.
  
 - #505 - em andamento.
 - #521 - Foi realizada uma nova opção de configuração para suprir atualizações solicitadas pela Apple. Será testada hoje.
