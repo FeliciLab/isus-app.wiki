@@ -1,3 +1,15 @@
+# Daily 02/07/2021
+
+Ready for production - Deploy IoS retornou. Será realizado estudo das resolver as dependências solicitadas pelo apple.
+ 
+- #505 - em andamento.
+- #521 - Foi realizada uma nova opção de configuração para suprir atualizações solicitadas pela Apple. Será testada hoje.
+- #522 - Analisando abordagens para se aplicar na correção do botão de concluir no login ID Saúde/Cadastro.
+
+> Help Desk
+- N/A
+
+---
 # Daily 30/06/2021
 
 Ready for production - Deploy de android bem sucedido. Deploy do IOS subiu e voltou com problema no Apptrack e um botão que está fora do padrão (por cima dos demais componentes).
