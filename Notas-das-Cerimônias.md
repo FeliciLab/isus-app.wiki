@@ -1,3 +1,15 @@
+# Daily 06/07/2021
+
+- #505 - estudando funções assíncronas nos testes do jest. Faltando o teste do item compartilhar.
+- #521 - bloqueada, esperando o mac ficar ligado.
+- #359 - iniciando o desenvolvimento.
+- #169 - iniciando o desenvolvimento.
+
+OBS.: Daily será modificada para as 9h.
+
+> Help Desk
+- N/A
+---
 # Daily 02/07/2021
 
 Ready for production - Deploy IoS retornou. Será realizado estudo para resolver as dependências solicitadas pelo apple.
