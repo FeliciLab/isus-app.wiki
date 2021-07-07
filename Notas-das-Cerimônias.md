@@ -1,3 +1,14 @@
+# Daily 07/07/2021
+
+- #505 - testes finalizados, branch atualizada. Será realizado teste no app e ver se as pequenas alterações não causaram impacto. após isso, se tudo estiver ok, estará pronta pra desk check.
+- #521 - atividade em andamento.
+- #359 - A atividade em refinamento do código realizado para tagueamento analytics para informação pessoal, após isso estará pronta pra desk check.
+- #169 - atividade em desenvolvimento.
+
+> Help Desk
+- N/A
+---
+
 # Daily 06/07/2021
 
 - #505 - estudando funções assíncronas nos testes do jest. Faltando o teste do item compartilhar.
