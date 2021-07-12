@@ -1,5 +1,8 @@
 > imagens hospedadas aqui -> https://github.com/EscolaDeSaudePublica/isus-app/issues/502
 
+### 2021-07-12
+![image](https://user-images.githubusercontent.com/6399202/125296570-cf26e200-e2fc-11eb-9d60-d7b176e49f05.png)
+
 ### 2021-06-28
 ![image](https://user-images.githubusercontent.com/6399202/123675018-a7258200-d818-11eb-8251-d7a438b0977d.png)
 
