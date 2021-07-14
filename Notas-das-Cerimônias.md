@@ -1,3 +1,13 @@
+# Daily 14/07/2021
+
+- #521 - Ficou pausada devido ao suporte ao time no treinamento ao vue.js.
+- #169 - Cron não executa o comando recomendado pelo site do laravel. Executa, apenas, o comando de exemplo do autor [ekito](https://github.com/Ekito/docker-cron/blob/master/crontab).
+- #semCard - familiarização dos componentes estáticos do vue.js, como estilização de uma tela.
+
+> Help Desk
+- N/A
+---
+
 # Daily 07/07/2021
 
 - #505 - testes finalizados, branch atualizada. Será realizado teste no app e ver se as pequenas alterações não causaram impacto. após isso, se tudo estiver ok, estará pronta pra desk check.
@@ -21,6 +31,7 @@ OBS.: Daily será modificada para as 9h.
 > Help Desk
 - N/A
 ---
+
 # Daily 02/07/2021
 
 Ready for production - Deploy IoS retornou. Será realizado estudo para resolver as dependências solicitadas pelo apple.
@@ -101,7 +112,6 @@ Ready for production - Aguardando desk check de resolução de bugs para lançar
 > Help Desk
 
 ---
-
 # Daily 21/06/2021
 
 Ready for production - Aguardando desk check de resolução de bugs para lançar a próxima versão.
