@@ -1,3 +1,14 @@
+# Daily 15/07/2021
+
+- #Ready to Beta Test - Irá ser dado a atenção hoje, pois os outros dias teve reuniões e treinamento. App Tracking Transparency está sendo o problema principal.
+- #521 - Ficou pausada devido ao suporte ao time no treinamento ao vue.js.
+- #169 - Cron já está na homologação.
+- #semCard - continuação dos estudos da tecnologia vue.js.
+
+> Help Desk
+- N/A
+---
+
 # Daily 14/07/2021
 
 - #521 - Ficou pausada devido ao suporte ao time no treinamento ao vue.js.
