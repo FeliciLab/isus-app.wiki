@@ -1,3 +1,29 @@
+# Daily 19/07/2021
+
+- #Ready to Beta Test - Foi criado uma tarefa para solucionar um bug aparecido no ambiente ios.
+- #521 - Foi visto a configuração e instalação de pacotes. Ao invés de ser manual será utilizada um pacote (dependência) para automatizar o processo.
+- #19 - Conseguiu por o projeto para rodar e conseguiu dar 
+progresso na atividade. 
+- #22 - Atividade em desenvolvimento.
+- #20 - Finalizada.
+- #21 - Estudando a atividade para adequar o layout correto com base nas dependências existentes do projeto.
+
+> Help Desk
+- N/A
+---
+
+# Daily 16/07/2021
+
+- #Ready to Beta Test - Foi criado uma tarefa para solucionar um bug aparecido no ambiente ios.
+- #521 - Foi visto a configuração e instalação de pacotes. Ao invés de ser manual será utilizada um pacote (dependência) para automatizar o processo.
+- #19 - Em preparação do ambiente qualiquiz para dar início a atividade.
+- #20 - Falta organizar as imagens na tela para a conclusão da atividade.
+- #semCard - continuação dos estudos da tecnologia vue.js.
+
+> Help Desk
+- N/A
+---
+
 # Daily 15/07/2021
 
 - #Ready to Beta Test - Irá ser dado a atenção hoje, pois os outros dias teve reuniões e treinamento. App Tracking Transparency está sendo o problema principal.
