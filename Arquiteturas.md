@@ -50,6 +50,56 @@
 
 # Arquitetura do Código
 
+* src/
+  * components
+  * pages
+    * Login
+      * loginModel.js
+      * loginForm.js
+      * loginHooks.js
+      * index.js
+    * Pessoa
+      * pessoaModel.js (Factory)
+      * atualizarPessoaHook.js
+      * criarPessoaHook.js
+      * Cadastro
+        * NovoCadastro
+          * index.js
+        * PreCadastro
+          * index.js
+      * Perfil
+        * EdicaoPessoal
+          * index.js
+        * EdicaoProfissional
+          * index.js
+    * FaleConosco
+      * faleConoscoHook.js
+      * Elmo
+        * index.js
+    * Home
+      * Banners
+      * Cards
+        * Servicos
+        * LinhasCuidado
+        * ForcaTarefa
+    * Wordpress
+      * MinhaSaude
+      * Educacao
+      * Pesquisa
+    * MenuLateral
+      * index.js
+  * providers (ex: requests)
+    * request.js
+    * requestAuth.js
+  * constants
+    * rotas
+    * analytics
+    * features
+    * cores
+  * assets
+  * contexts
+  * routes
+
 # Arquitetura de comunicação entre sistemas
 
 # Arquitetura do Banco de Dados
