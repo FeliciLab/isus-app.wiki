@@ -1,3 +1,48 @@
+# Reunião de QA
+
+## Criar *templates* dos `Pull Requests`
+
+Feito ✅
+
+## Padronização da estilização do código
+
+- Prettier
+- ESLint
+- Editorconfig
+- `Ctrl + Shit + i`; `Salvar`; (Isso no VSCode)
+
+## Adicionar biblioteca de ícones no `Qualiquiz`
+
+- Verificamos que o projeto já tem isso
+
+[Bootstrap Icons | BootstrapVue](https://bootstrap-vue.org/docs/icons)
+
+## Remodelação do `Wiki` do `iSUS`
+
+[Home · EscolaDeSaudePublica/isus-app Wiki](https://github.com/EscolaDeSaudePublica/isus-app/wiki)
+
+## Possibilidade de usarmos o *`Vuetifyjs`* no `Qualiquiz`
+
+- Percebemos que isso traria mais malefícios do que benefícios, tendo em vista que já temos muita coisa feita.
+- Fica para os próximos projetos a recomendação da análise da viabilidade do uso desde o início do projeto.
+
+## Qual será a nossa metodologia de trabalho?
+
+### Reuniões:
+
+- Daily: todos os dias às 9:00 horas
+- Qualidade (`QA`): de 15 em 15 dias (um por `Sprint`), preferencialmente na sexta-feira 15:00 horas
+- Papinho-Tech: de 15 em 15 dias (um por `Sprint`), preferencialmente na segunda-feira de 16:00 às 17:00 horas
+- Alinhamento para o dia 14/09
+- Próxima `Sprint Planning` para o dia 20/09
+
+## Vale a pena usar o Zenhub?
+
+- Decidimos que vamos estudar essa possibilidade
+- A Janete vai avaliar com a gerencia se isso é "Legal"
+
+[ZenHub](https://app.zenhub.com/)
+
 # Daily 10/08/2021
 
 - apresentação do qualiquiz hoje. Processo de envio pro ar do qualiquiz em andamento.
